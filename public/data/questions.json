@@ -32,7 +32,10 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-operating-system-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0011",
+      "os-kp-0019"
+    ],
     "estimated_time": 3
   },
   {
@@ -68,7 +71,10 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-operating-system-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0014",
+      "os-kp-0027"
+    ],
     "estimated_time": 3
   },
   {
@@ -104,7 +110,10 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-operating-system-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0008",
+      "os-kp-0007"
+    ],
     "estimated_time": 3
   },
   {
@@ -175,7 +184,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-operating-system-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0075"
+    ],
     "estimated_time": 3
   },
   {
@@ -210,7 +221,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0049"
+    ],
     "estimated_time": 3
   },
   {
@@ -246,7 +259,10 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0049",
+      "os-kp-0056"
+    ],
     "estimated_time": 3
   },
   {
@@ -282,7 +298,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0079"
+    ],
     "estimated_time": 3
   },
   {
@@ -355,7 +373,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0071"
+    ],
     "estimated_time": 3
   },
   {
@@ -391,7 +411,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0039"
+    ],
     "estimated_time": 3
   },
   {
@@ -428,7 +450,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0011"
+    ],
     "estimated_time": 3
   },
   {
@@ -465,7 +489,9 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-operating-system-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0025"
+    ],
     "estimated_time": 3
   },
   {
@@ -614,7 +640,10 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0049",
+      "os-kp-0054"
+    ],
     "estimated_time": 3
   },
   {
@@ -653,7 +682,10 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-operating-system-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0009",
+      "os-kp-0010"
+    ],
     "estimated_time": 3
   },
   {
@@ -671,7 +703,9 @@
     ],
     "difficulty": "easy",
     "chapter": "mod-operating-system-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0019"
+    ],
     "estimated_time": 3
   },
   {
@@ -709,7 +743,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0727"
+    ],
     "estimated_time": 3
   },
   {
@@ -729,7 +765,11 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0075",
+      "os-kp-0082",
+      "os-kp-0083"
+    ],
     "estimated_time": 3
   },
   {
@@ -747,7 +787,9 @@
     ],
     "difficulty": "medium",
     "chapter": "mod-operating-system-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0049"
+    ],
     "estimated_time": 5
   },
   {
@@ -767,7 +809,88 @@
     ],
     "difficulty": "hard",
     "chapter": "mod-operating-system-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "os-kp-0077",
+      "os-kp-0075"
+    ],
     "estimated_time": 5
+  },
+  {
+    "id": "mod-operating-system-q-25",
+    "slug": "durable-log-ack",
+    "type": "single",
+    "stem": "Linux 服务向一个早已存在的本地日志文件追加记录。已确认 write 写满整条记录，紧接着服务回复“保存成功”，但机器随即断电，重启后尾部记录消失。磁盘可靠执行刷盘请求。为让成功回复表示该条已持久化，应在哪一刻回复？",
+    "options": [
+      {
+        "key": "A",
+        "text": "write 返回整条记录长度后立即回复"
+      },
+      {
+        "key": "B",
+        "text": "另一个描述符能读回本条内容后回复"
+      },
+      {
+        "key": "C",
+        "text": "取得文件大小增长后的 stat 结果再回复"
+      },
+      {
+        "key": "D",
+        "text": "对写入的文件描述符执行 fsync 成功后回复"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "普通缓冲写入返回时数据可能仍在内核页缓存。读回内容或看到新文件大小都可能来自内存。对这个已存在的文件完成写入后，等待 fsync 成功再确认，可将本次数据及恢复它所需的文件元数据提交到持久介质；刷盘失败则不能确认成功。",
+    "tags": [
+      "页缓存",
+      "同步回写"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-operating-system-c-4",
+    "knowledge_points": [
+      "os-kp-0720",
+      "os-kp-0728"
+    ],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-operating-system-q-26",
+    "slug": "epoll-et-partial-read",
+    "type": "single",
+    "stem": "Linux 服务在非阻塞 TCP 套接字上使用 epoll 边缘触发。一次到达 12 KB 后再无新数据，服务接到可读通知只读 4 KB 就回到 epoll_wait，剩余字节迟迟未处理。要保留边缘触发，哪种修改能避免遗漏这批数据？",
+    "options": [
+      {
+        "key": "A",
+        "text": "每次接到通知只读 4 KB，然后延长等待超时"
+      },
+      {
+        "key": "B",
+        "text": "收到通知后反复读取，直到返回 EAGAIN 或遇到关闭、错误"
+      },
+      {
+        "key": "C",
+        "text": "将读取上限改为 8 KB，每次通知仍只读一次"
+      },
+      {
+        "key": "D",
+        "text": "改由写就绪通知驱动读取，每次读取固定 4 KB"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "边缘触发通告就绪变化，已有未读数据并不保证再次产生通知。读取返回正数时继续处理；非阻塞读取到 EAGAIN 表示当前已读空，可以再等通知。读到 0 或不可恢复错误则应处理连接结束。增大一次读取量仍可能在缓冲区留下数据。",
+    "tags": [
+      "I/O管理",
+      "文件描述符"
+    ],
+    "difficulty": "medium",
+    "chapter": "mod-operating-system-c-4",
+    "knowledge_points": [
+      "os-kp-0098",
+      "os-kp-0731"
+    ],
+    "estimated_time": 3
   }
 ]

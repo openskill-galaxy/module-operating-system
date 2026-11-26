@@ -134,13 +134,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-3"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "内核态",
     "summary": "特权态操作系统内核运行的模式",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-3"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核态\n\n特权态操作系统内核运行的模式",
@@ -155,13 +159,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-3"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "系统调用",
     "summary": "用户程序请求OS服务的接口",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-3"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 系统调用\n\n用户程序请求OS服务的接口",
@@ -176,13 +184,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-18"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "中断",
     "summary": "硬件向CPU发送的事件信号",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-18"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中断\n\n硬件向CPU发送的事件信号",
@@ -197,13 +209,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-18"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "异常",
     "summary": "CPU执行指令时发生的错误事件",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-18"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 异常\n\nCPU执行指令时发生的错误事件",
@@ -218,13 +234,19 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-1",
+      "mod-operating-system-q-12"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "进程",
     "summary": "程序的执行实例资源分配的基本单位",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-1",
+      "mod-operating-system-q-12"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程\n\n程序的执行实例资源分配的基本单位",
@@ -281,13 +303,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-2"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "进程状态",
     "summary": "新建就绪运行阻塞终止",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-2"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程状态\n\n新建就绪运行阻塞终止",
@@ -386,13 +412,19 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-1",
+      "mod-operating-system-q-19"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "线程",
     "summary": "CPU调度的基本单位轻量级进程",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-1",
+      "mod-operating-system-q-19"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程\n\nCPU调度的基本单位轻量级进程",
@@ -512,13 +544,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-13"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "并发",
     "summary": "多个任务在同一时间间隔内交替执行",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-13"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 并发\n\n多个任务在同一时间间隔内交替执行",
@@ -554,13 +590,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-2"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "调度",
     "summary": "从就绪队列中选择进程分配CPU",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-2"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度\n\n从就绪队列中选择进程分配CPU",
@@ -806,13 +846,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "信号量",
     "summary": "用于进程同步的整型变量",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 信号量\n\n用于进程同步的整型变量",
@@ -1016,13 +1060,23 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-6",
+      "mod-operating-system-q-7",
+      "mod-operating-system-q-17",
+      "mod-operating-system-q-23"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "死锁",
     "summary": "多个进程互相等待对方释放资源",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-6",
+      "mod-operating-system-q-7",
+      "mod-operating-system-q-17",
+      "mod-operating-system-q-23"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁\n\n多个进程互相等待对方释放资源",
@@ -1121,13 +1175,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-17"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "死锁预防",
     "summary": "破坏四个必要条件之一",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-17"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁预防\n\n破坏四个必要条件之一",
@@ -1163,13 +1221,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-7"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "银行家算法",
     "summary": "著名的死锁避免算法",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-7"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 银行家算法\n\n著名的死锁避免算法",
@@ -1478,13 +1540,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-10"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "地址转换",
     "summary": "逻辑地址→物理地址的转换",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-10"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 地址转换\n\n逻辑地址→物理地址的转换",
@@ -1562,13 +1628,21 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-5",
+      "mod-operating-system-q-22",
+      "mod-operating-system-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "虚拟内存",
     "summary": "提供大于物理内存的地址空间",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-5",
+      "mod-operating-system-q-22",
+      "mod-operating-system-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 虚拟内存\n\n提供大于物理内存的地址空间",
@@ -1604,13 +1678,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "缺页中断",
     "summary": "访问不在内存的页时触发的中断",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 缺页中断\n\n访问不在内存的页时触发的中断",
@@ -1646,13 +1724,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-8"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "LRU",
     "summary": "最近最久未使用页面置换",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-8"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# LRU\n\n最近最久未使用页面置换",
@@ -1709,13 +1791,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "抖动",
     "summary": "频繁换页导致CPU利用率剧降",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 抖动\n\n频繁换页导致CPU利用率剧降",
@@ -1730,13 +1816,17 @@
       "操作系统"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "工作集",
     "summary": "进程一段时间内访问的页面集合",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-operating-system-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 工作集\n\n进程一段时间内访问的页面集合",
@@ -1929,7 +2019,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 连续分配\n\n文件占用连续的磁盘块",
-    "slug": "连续分配"
+    "slug": "contiguous-allocation-disk"
   },
   {
     "id": "os-kp-0093",
@@ -2055,7 +2145,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O控制\n\n管理输入输出设备的方法",
-    "slug": "i/o控制"
+    "slug": "i-o控制"
   },
   {
     "id": "os-kp-0099",
@@ -2139,7 +2229,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O缓冲\n\n暂存I/O数据协调速度差异",
-    "slug": "i/o缓冲"
+    "slug": "i-o缓冲"
   },
   {
     "id": "os-kp-0103",
@@ -2349,7 +2439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点1\n\n操作系统知识点：进程1",
-    "slug": "进程知识点1"
+    "slug": "进程知识点1",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0113",
@@ -2370,7 +2461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点2\n\n操作系统知识点：线程2",
-    "slug": "线程知识点2"
+    "slug": "线程知识点2",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0114",
@@ -2391,7 +2483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点3\n\n操作系统知识点：调度3",
-    "slug": "调度知识点3"
+    "slug": "调度知识点3",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0115",
@@ -2412,7 +2505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点4\n\n操作系统知识点：同步4",
-    "slug": "同步知识点4"
+    "slug": "同步知识点4",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0116",
@@ -2433,7 +2527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点5\n\n操作系统知识点：死锁5",
-    "slug": "死锁知识点5"
+    "slug": "死锁知识点5",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0117",
@@ -2454,7 +2549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点6\n\n操作系统知识点：内存6",
-    "slug": "内存知识点6"
+    "slug": "内存知识点6",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0118",
@@ -2475,7 +2571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点7\n\n操作系统知识点：文件7",
-    "slug": "文件知识点7"
+    "slug": "文件知识点7",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0119",
@@ -2496,7 +2593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点8\n\n操作系统知识点：I/O8",
-    "slug": "i/o知识点8"
+    "slug": "i-o知识点8",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0120",
@@ -2517,7 +2615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点9\n\n操作系统知识点：Linux9",
-    "slug": "linux知识点9"
+    "slug": "linux知识点9",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0121",
@@ -2538,7 +2637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点10\n\n操作系统知识点：综合10",
-    "slug": "综合知识点10"
+    "slug": "综合知识点10",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0122",
@@ -2559,7 +2659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点11\n\n操作系统知识点：进程11",
-    "slug": "进程知识点11"
+    "slug": "进程知识点11",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0123",
@@ -2580,7 +2681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点12\n\n操作系统知识点：线程12",
-    "slug": "线程知识点12"
+    "slug": "线程知识点12",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0124",
@@ -2601,7 +2703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点13\n\n操作系统知识点：调度13",
-    "slug": "调度知识点13"
+    "slug": "调度知识点13",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0125",
@@ -2622,7 +2725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点14\n\n操作系统知识点：同步14",
-    "slug": "同步知识点14"
+    "slug": "同步知识点14",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0126",
@@ -2643,7 +2747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点15\n\n操作系统知识点：死锁15",
-    "slug": "死锁知识点15"
+    "slug": "死锁知识点15",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0127",
@@ -2664,7 +2769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点16\n\n操作系统知识点：内存16",
-    "slug": "内存知识点16"
+    "slug": "内存知识点16",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0128",
@@ -2685,7 +2791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点17\n\n操作系统知识点：文件17",
-    "slug": "文件知识点17"
+    "slug": "文件知识点17",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0129",
@@ -2706,7 +2813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点18\n\n操作系统知识点：I/O18",
-    "slug": "i/o知识点18"
+    "slug": "i-o知识点18",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0130",
@@ -2727,7 +2835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点19\n\n操作系统知识点：Linux19",
-    "slug": "linux知识点19"
+    "slug": "linux知识点19",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0131",
@@ -2748,7 +2857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点20\n\n操作系统知识点：综合20",
-    "slug": "综合知识点20"
+    "slug": "综合知识点20",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0132",
@@ -2769,7 +2879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点21\n\n操作系统知识点：进程21",
-    "slug": "进程知识点21"
+    "slug": "进程知识点21",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0133",
@@ -2790,7 +2901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点22\n\n操作系统知识点：线程22",
-    "slug": "线程知识点22"
+    "slug": "线程知识点22",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0134",
@@ -2811,7 +2923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点23\n\n操作系统知识点：调度23",
-    "slug": "调度知识点23"
+    "slug": "调度知识点23",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0135",
@@ -2832,7 +2945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点24\n\n操作系统知识点：同步24",
-    "slug": "同步知识点24"
+    "slug": "同步知识点24",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0136",
@@ -2853,7 +2967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点25\n\n操作系统知识点：死锁25",
-    "slug": "死锁知识点25"
+    "slug": "死锁知识点25",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0137",
@@ -2874,7 +2989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点26\n\n操作系统知识点：内存26",
-    "slug": "内存知识点26"
+    "slug": "内存知识点26",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0138",
@@ -2895,7 +3011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点27\n\n操作系统知识点：文件27",
-    "slug": "文件知识点27"
+    "slug": "文件知识点27",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0139",
@@ -2916,7 +3033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点28\n\n操作系统知识点：I/O28",
-    "slug": "i/o知识点28"
+    "slug": "i-o知识点28",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0140",
@@ -2937,7 +3055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点29\n\n操作系统知识点：Linux29",
-    "slug": "linux知识点29"
+    "slug": "linux知识点29",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0141",
@@ -2958,7 +3077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点30\n\n操作系统知识点：综合30",
-    "slug": "综合知识点30"
+    "slug": "综合知识点30",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0142",
@@ -2979,7 +3099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点31\n\n操作系统知识点：进程31",
-    "slug": "进程知识点31"
+    "slug": "进程知识点31",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0143",
@@ -3000,7 +3121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点32\n\n操作系统知识点：线程32",
-    "slug": "线程知识点32"
+    "slug": "线程知识点32",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0144",
@@ -3021,7 +3143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点33\n\n操作系统知识点：调度33",
-    "slug": "调度知识点33"
+    "slug": "调度知识点33",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0145",
@@ -3042,7 +3165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点34\n\n操作系统知识点：同步34",
-    "slug": "同步知识点34"
+    "slug": "同步知识点34",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0146",
@@ -3063,7 +3187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点35\n\n操作系统知识点：死锁35",
-    "slug": "死锁知识点35"
+    "slug": "死锁知识点35",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0147",
@@ -3084,7 +3209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点36\n\n操作系统知识点：内存36",
-    "slug": "内存知识点36"
+    "slug": "内存知识点36",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0148",
@@ -3105,7 +3231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点37\n\n操作系统知识点：文件37",
-    "slug": "文件知识点37"
+    "slug": "文件知识点37",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0149",
@@ -3126,7 +3253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点38\n\n操作系统知识点：I/O38",
-    "slug": "i/o知识点38"
+    "slug": "i-o知识点38",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0150",
@@ -3147,7 +3275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点39\n\n操作系统知识点：Linux39",
-    "slug": "linux知识点39"
+    "slug": "linux知识点39",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0151",
@@ -3168,7 +3297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点40\n\n操作系统知识点：综合40",
-    "slug": "综合知识点40"
+    "slug": "综合知识点40",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0152",
@@ -3189,7 +3319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点41\n\n操作系统知识点：进程41",
-    "slug": "进程知识点41"
+    "slug": "进程知识点41",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0153",
@@ -3210,7 +3341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点42\n\n操作系统知识点：线程42",
-    "slug": "线程知识点42"
+    "slug": "线程知识点42",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0154",
@@ -3231,7 +3363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点43\n\n操作系统知识点：调度43",
-    "slug": "调度知识点43"
+    "slug": "调度知识点43",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0155",
@@ -3252,7 +3385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点44\n\n操作系统知识点：同步44",
-    "slug": "同步知识点44"
+    "slug": "同步知识点44",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0156",
@@ -3273,7 +3407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点45\n\n操作系统知识点：死锁45",
-    "slug": "死锁知识点45"
+    "slug": "死锁知识点45",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0157",
@@ -3294,7 +3429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点46\n\n操作系统知识点：内存46",
-    "slug": "内存知识点46"
+    "slug": "内存知识点46",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0158",
@@ -3315,7 +3451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点47\n\n操作系统知识点：文件47",
-    "slug": "文件知识点47"
+    "slug": "文件知识点47",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0159",
@@ -3336,7 +3473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点48\n\n操作系统知识点：I/O48",
-    "slug": "i/o知识点48"
+    "slug": "i-o知识点48",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0160",
@@ -3357,7 +3495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点49\n\n操作系统知识点：Linux49",
-    "slug": "linux知识点49"
+    "slug": "linux知识点49",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0161",
@@ -3378,7 +3517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点50\n\n操作系统知识点：综合50",
-    "slug": "综合知识点50"
+    "slug": "综合知识点50",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0162",
@@ -3399,7 +3539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点51\n\n操作系统知识点：进程51",
-    "slug": "进程知识点51"
+    "slug": "进程知识点51",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0163",
@@ -3420,7 +3561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点52\n\n操作系统知识点：线程52",
-    "slug": "线程知识点52"
+    "slug": "线程知识点52",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0164",
@@ -3441,7 +3583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点53\n\n操作系统知识点：调度53",
-    "slug": "调度知识点53"
+    "slug": "调度知识点53",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0165",
@@ -3462,7 +3605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点54\n\n操作系统知识点：同步54",
-    "slug": "同步知识点54"
+    "slug": "同步知识点54",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0166",
@@ -3483,7 +3627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点55\n\n操作系统知识点：死锁55",
-    "slug": "死锁知识点55"
+    "slug": "死锁知识点55",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0167",
@@ -3504,7 +3649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点56\n\n操作系统知识点：内存56",
-    "slug": "内存知识点56"
+    "slug": "内存知识点56",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0168",
@@ -3525,7 +3671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点57\n\n操作系统知识点：文件57",
-    "slug": "文件知识点57"
+    "slug": "文件知识点57",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0169",
@@ -3546,7 +3693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点58\n\n操作系统知识点：I/O58",
-    "slug": "i/o知识点58"
+    "slug": "i-o知识点58",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0170",
@@ -3567,7 +3715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点59\n\n操作系统知识点：Linux59",
-    "slug": "linux知识点59"
+    "slug": "linux知识点59",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0171",
@@ -3588,7 +3737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点60\n\n操作系统知识点：综合60",
-    "slug": "综合知识点60"
+    "slug": "综合知识点60",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0172",
@@ -3609,7 +3759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点61\n\n操作系统知识点：进程61",
-    "slug": "进程知识点61"
+    "slug": "进程知识点61",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0173",
@@ -3630,7 +3781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点62\n\n操作系统知识点：线程62",
-    "slug": "线程知识点62"
+    "slug": "线程知识点62",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0174",
@@ -3651,7 +3803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点63\n\n操作系统知识点：调度63",
-    "slug": "调度知识点63"
+    "slug": "调度知识点63",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0175",
@@ -3672,7 +3825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点64\n\n操作系统知识点：同步64",
-    "slug": "同步知识点64"
+    "slug": "同步知识点64",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0176",
@@ -3693,7 +3847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点65\n\n操作系统知识点：死锁65",
-    "slug": "死锁知识点65"
+    "slug": "死锁知识点65",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0177",
@@ -3714,7 +3869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点66\n\n操作系统知识点：内存66",
-    "slug": "内存知识点66"
+    "slug": "内存知识点66",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0178",
@@ -3735,7 +3891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点67\n\n操作系统知识点：文件67",
-    "slug": "文件知识点67"
+    "slug": "文件知识点67",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0179",
@@ -3756,7 +3913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点68\n\n操作系统知识点：I/O68",
-    "slug": "i/o知识点68"
+    "slug": "i-o知识点68",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0180",
@@ -3777,7 +3935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点69\n\n操作系统知识点：Linux69",
-    "slug": "linux知识点69"
+    "slug": "linux知识点69",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0181",
@@ -3798,7 +3957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点70\n\n操作系统知识点：综合70",
-    "slug": "综合知识点70"
+    "slug": "综合知识点70",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0182",
@@ -3819,7 +3979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点71\n\n操作系统知识点：进程71",
-    "slug": "进程知识点71"
+    "slug": "进程知识点71",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0183",
@@ -3840,7 +4001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点72\n\n操作系统知识点：线程72",
-    "slug": "线程知识点72"
+    "slug": "线程知识点72",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0184",
@@ -3861,7 +4023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点73\n\n操作系统知识点：调度73",
-    "slug": "调度知识点73"
+    "slug": "调度知识点73",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0185",
@@ -3882,7 +4045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点74\n\n操作系统知识点：同步74",
-    "slug": "同步知识点74"
+    "slug": "同步知识点74",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0186",
@@ -3903,7 +4067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点75\n\n操作系统知识点：死锁75",
-    "slug": "死锁知识点75"
+    "slug": "死锁知识点75",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0187",
@@ -3924,7 +4089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点76\n\n操作系统知识点：内存76",
-    "slug": "内存知识点76"
+    "slug": "内存知识点76",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0188",
@@ -3945,7 +4111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点77\n\n操作系统知识点：文件77",
-    "slug": "文件知识点77"
+    "slug": "文件知识点77",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0189",
@@ -3966,7 +4133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点78\n\n操作系统知识点：I/O78",
-    "slug": "i/o知识点78"
+    "slug": "i-o知识点78",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0190",
@@ -3987,7 +4155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点79\n\n操作系统知识点：Linux79",
-    "slug": "linux知识点79"
+    "slug": "linux知识点79",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0191",
@@ -4008,7 +4177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点80\n\n操作系统知识点：综合80",
-    "slug": "综合知识点80"
+    "slug": "综合知识点80",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0192",
@@ -4029,7 +4199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点81\n\n操作系统知识点：进程81",
-    "slug": "进程知识点81"
+    "slug": "进程知识点81",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0193",
@@ -4050,7 +4221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点82\n\n操作系统知识点：线程82",
-    "slug": "线程知识点82"
+    "slug": "线程知识点82",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0194",
@@ -4071,7 +4243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点83\n\n操作系统知识点：调度83",
-    "slug": "调度知识点83"
+    "slug": "调度知识点83",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0195",
@@ -4092,7 +4265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点84\n\n操作系统知识点：同步84",
-    "slug": "同步知识点84"
+    "slug": "同步知识点84",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0196",
@@ -4113,7 +4287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点85\n\n操作系统知识点：死锁85",
-    "slug": "死锁知识点85"
+    "slug": "死锁知识点85",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0197",
@@ -4134,7 +4309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点86\n\n操作系统知识点：内存86",
-    "slug": "内存知识点86"
+    "slug": "内存知识点86",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0198",
@@ -4155,7 +4331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点87\n\n操作系统知识点：文件87",
-    "slug": "文件知识点87"
+    "slug": "文件知识点87",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0199",
@@ -4176,7 +4353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点88\n\n操作系统知识点：I/O88",
-    "slug": "i/o知识点88"
+    "slug": "i-o知识点88",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0200",
@@ -4197,7 +4375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点89\n\n操作系统知识点：Linux89",
-    "slug": "linux知识点89"
+    "slug": "linux知识点89",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0201",
@@ -4218,7 +4397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点90\n\n操作系统知识点：综合90",
-    "slug": "综合知识点90"
+    "slug": "综合知识点90",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0202",
@@ -4239,7 +4419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点91\n\n操作系统知识点：进程91",
-    "slug": "进程知识点91"
+    "slug": "进程知识点91",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0203",
@@ -4260,7 +4441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点92\n\n操作系统知识点：线程92",
-    "slug": "线程知识点92"
+    "slug": "线程知识点92",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0204",
@@ -4281,7 +4463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点93\n\n操作系统知识点：调度93",
-    "slug": "调度知识点93"
+    "slug": "调度知识点93",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0205",
@@ -4302,7 +4485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点94\n\n操作系统知识点：同步94",
-    "slug": "同步知识点94"
+    "slug": "同步知识点94",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0206",
@@ -4323,7 +4507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点95\n\n操作系统知识点：死锁95",
-    "slug": "死锁知识点95"
+    "slug": "死锁知识点95",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0207",
@@ -4344,7 +4529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点96\n\n操作系统知识点：内存96",
-    "slug": "内存知识点96"
+    "slug": "内存知识点96",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0208",
@@ -4365,7 +4551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点97\n\n操作系统知识点：文件97",
-    "slug": "文件知识点97"
+    "slug": "文件知识点97",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0209",
@@ -4386,7 +4573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点98\n\n操作系统知识点：I/O98",
-    "slug": "i/o知识点98"
+    "slug": "i-o知识点98",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0210",
@@ -4407,7 +4595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点99\n\n操作系统知识点：Linux99",
-    "slug": "linux知识点99"
+    "slug": "linux知识点99",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0211",
@@ -4428,7 +4617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点100\n\n操作系统知识点：综合100",
-    "slug": "综合知识点100"
+    "slug": "综合知识点100",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0212",
@@ -4449,7 +4639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点101\n\n操作系统知识点：进程101",
-    "slug": "进程知识点101"
+    "slug": "进程知识点101",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0213",
@@ -4470,7 +4661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点102\n\n操作系统知识点：线程102",
-    "slug": "线程知识点102"
+    "slug": "线程知识点102",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0214",
@@ -4491,7 +4683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点103\n\n操作系统知识点：调度103",
-    "slug": "调度知识点103"
+    "slug": "调度知识点103",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0215",
@@ -4512,7 +4705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点104\n\n操作系统知识点：同步104",
-    "slug": "同步知识点104"
+    "slug": "同步知识点104",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0216",
@@ -4533,7 +4727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点105\n\n操作系统知识点：死锁105",
-    "slug": "死锁知识点105"
+    "slug": "死锁知识点105",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0217",
@@ -4554,7 +4749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点106\n\n操作系统知识点：内存106",
-    "slug": "内存知识点106"
+    "slug": "内存知识点106",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0218",
@@ -4575,7 +4771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点107\n\n操作系统知识点：文件107",
-    "slug": "文件知识点107"
+    "slug": "文件知识点107",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0219",
@@ -4596,7 +4793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点108\n\n操作系统知识点：I/O108",
-    "slug": "i/o知识点108"
+    "slug": "i-o知识点108",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0220",
@@ -4617,7 +4815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点109\n\n操作系统知识点：Linux109",
-    "slug": "linux知识点109"
+    "slug": "linux知识点109",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0221",
@@ -4638,7 +4837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点110\n\n操作系统知识点：综合110",
-    "slug": "综合知识点110"
+    "slug": "综合知识点110",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0222",
@@ -4659,7 +4859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点111\n\n操作系统知识点：进程111",
-    "slug": "进程知识点111"
+    "slug": "进程知识点111",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0223",
@@ -4680,7 +4881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点112\n\n操作系统知识点：线程112",
-    "slug": "线程知识点112"
+    "slug": "线程知识点112",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0224",
@@ -4701,7 +4903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点113\n\n操作系统知识点：调度113",
-    "slug": "调度知识点113"
+    "slug": "调度知识点113",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0225",
@@ -4722,7 +4925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点114\n\n操作系统知识点：同步114",
-    "slug": "同步知识点114"
+    "slug": "同步知识点114",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0226",
@@ -4743,7 +4947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点115\n\n操作系统知识点：死锁115",
-    "slug": "死锁知识点115"
+    "slug": "死锁知识点115",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0227",
@@ -4764,7 +4969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点116\n\n操作系统知识点：内存116",
-    "slug": "内存知识点116"
+    "slug": "内存知识点116",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0228",
@@ -4785,7 +4991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点117\n\n操作系统知识点：文件117",
-    "slug": "文件知识点117"
+    "slug": "文件知识点117",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0229",
@@ -4806,7 +5013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点118\n\n操作系统知识点：I/O118",
-    "slug": "i/o知识点118"
+    "slug": "i-o知识点118",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0230",
@@ -4827,7 +5035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点119\n\n操作系统知识点：Linux119",
-    "slug": "linux知识点119"
+    "slug": "linux知识点119",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0231",
@@ -4848,7 +5057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点120\n\n操作系统知识点：综合120",
-    "slug": "综合知识点120"
+    "slug": "综合知识点120",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0232",
@@ -4869,7 +5079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点121\n\n操作系统知识点：进程121",
-    "slug": "进程知识点121"
+    "slug": "进程知识点121",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0233",
@@ -4890,7 +5101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点122\n\n操作系统知识点：线程122",
-    "slug": "线程知识点122"
+    "slug": "线程知识点122",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0234",
@@ -4911,7 +5123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点123\n\n操作系统知识点：调度123",
-    "slug": "调度知识点123"
+    "slug": "调度知识点123",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0235",
@@ -4932,7 +5145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点124\n\n操作系统知识点：同步124",
-    "slug": "同步知识点124"
+    "slug": "同步知识点124",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0236",
@@ -4953,7 +5167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点125\n\n操作系统知识点：死锁125",
-    "slug": "死锁知识点125"
+    "slug": "死锁知识点125",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0237",
@@ -4974,7 +5189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点126\n\n操作系统知识点：内存126",
-    "slug": "内存知识点126"
+    "slug": "内存知识点126",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0238",
@@ -4995,7 +5211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点127\n\n操作系统知识点：文件127",
-    "slug": "文件知识点127"
+    "slug": "文件知识点127",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0239",
@@ -5016,7 +5233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点128\n\n操作系统知识点：I/O128",
-    "slug": "i/o知识点128"
+    "slug": "i-o知识点128",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0240",
@@ -5037,7 +5255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点129\n\n操作系统知识点：Linux129",
-    "slug": "linux知识点129"
+    "slug": "linux知识点129",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0241",
@@ -5058,7 +5277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点130\n\n操作系统知识点：综合130",
-    "slug": "综合知识点130"
+    "slug": "综合知识点130",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0242",
@@ -5079,7 +5299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点131\n\n操作系统知识点：进程131",
-    "slug": "进程知识点131"
+    "slug": "进程知识点131",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0243",
@@ -5100,7 +5321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点132\n\n操作系统知识点：线程132",
-    "slug": "线程知识点132"
+    "slug": "线程知识点132",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0244",
@@ -5121,7 +5343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点133\n\n操作系统知识点：调度133",
-    "slug": "调度知识点133"
+    "slug": "调度知识点133",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0245",
@@ -5142,7 +5365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点134\n\n操作系统知识点：同步134",
-    "slug": "同步知识点134"
+    "slug": "同步知识点134",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0246",
@@ -5163,7 +5387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点135\n\n操作系统知识点：死锁135",
-    "slug": "死锁知识点135"
+    "slug": "死锁知识点135",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0247",
@@ -5184,7 +5409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点136\n\n操作系统知识点：内存136",
-    "slug": "内存知识点136"
+    "slug": "内存知识点136",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0248",
@@ -5205,7 +5431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点137\n\n操作系统知识点：文件137",
-    "slug": "文件知识点137"
+    "slug": "文件知识点137",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0249",
@@ -5226,7 +5453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点138\n\n操作系统知识点：I/O138",
-    "slug": "i/o知识点138"
+    "slug": "i-o知识点138",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0250",
@@ -5247,7 +5475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点139\n\n操作系统知识点：Linux139",
-    "slug": "linux知识点139"
+    "slug": "linux知识点139",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0251",
@@ -5268,7 +5497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点140\n\n操作系统知识点：综合140",
-    "slug": "综合知识点140"
+    "slug": "综合知识点140",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0252",
@@ -5289,7 +5519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点141\n\n操作系统知识点：进程141",
-    "slug": "进程知识点141"
+    "slug": "进程知识点141",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0253",
@@ -5310,7 +5541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点142\n\n操作系统知识点：线程142",
-    "slug": "线程知识点142"
+    "slug": "线程知识点142",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0254",
@@ -5331,7 +5563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点143\n\n操作系统知识点：调度143",
-    "slug": "调度知识点143"
+    "slug": "调度知识点143",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0255",
@@ -5352,7 +5585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点144\n\n操作系统知识点：同步144",
-    "slug": "同步知识点144"
+    "slug": "同步知识点144",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0256",
@@ -5373,7 +5607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点145\n\n操作系统知识点：死锁145",
-    "slug": "死锁知识点145"
+    "slug": "死锁知识点145",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0257",
@@ -5394,7 +5629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点146\n\n操作系统知识点：内存146",
-    "slug": "内存知识点146"
+    "slug": "内存知识点146",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0258",
@@ -5415,7 +5651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点147\n\n操作系统知识点：文件147",
-    "slug": "文件知识点147"
+    "slug": "文件知识点147",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0259",
@@ -5436,7 +5673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点148\n\n操作系统知识点：I/O148",
-    "slug": "i/o知识点148"
+    "slug": "i-o知识点148",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0260",
@@ -5457,7 +5695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点149\n\n操作系统知识点：Linux149",
-    "slug": "linux知识点149"
+    "slug": "linux知识点149",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0261",
@@ -5478,7 +5717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点150\n\n操作系统知识点：综合150",
-    "slug": "综合知识点150"
+    "slug": "综合知识点150",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0262",
@@ -5499,7 +5739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点151\n\n操作系统知识点：进程151",
-    "slug": "进程知识点151"
+    "slug": "进程知识点151",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0263",
@@ -5520,7 +5761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点152\n\n操作系统知识点：线程152",
-    "slug": "线程知识点152"
+    "slug": "线程知识点152",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0264",
@@ -5541,7 +5783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点153\n\n操作系统知识点：调度153",
-    "slug": "调度知识点153"
+    "slug": "调度知识点153",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0265",
@@ -5562,7 +5805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点154\n\n操作系统知识点：同步154",
-    "slug": "同步知识点154"
+    "slug": "同步知识点154",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0266",
@@ -5583,7 +5827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点155\n\n操作系统知识点：死锁155",
-    "slug": "死锁知识点155"
+    "slug": "死锁知识点155",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0267",
@@ -5604,7 +5849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点156\n\n操作系统知识点：内存156",
-    "slug": "内存知识点156"
+    "slug": "内存知识点156",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0268",
@@ -5625,7 +5871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点157\n\n操作系统知识点：文件157",
-    "slug": "文件知识点157"
+    "slug": "文件知识点157",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0269",
@@ -5646,7 +5893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点158\n\n操作系统知识点：I/O158",
-    "slug": "i/o知识点158"
+    "slug": "i-o知识点158",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0270",
@@ -5667,7 +5915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点159\n\n操作系统知识点：Linux159",
-    "slug": "linux知识点159"
+    "slug": "linux知识点159",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0271",
@@ -5688,7 +5937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点160\n\n操作系统知识点：综合160",
-    "slug": "综合知识点160"
+    "slug": "综合知识点160",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0272",
@@ -5709,7 +5959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点161\n\n操作系统知识点：进程161",
-    "slug": "进程知识点161"
+    "slug": "进程知识点161",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0273",
@@ -5730,7 +5981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点162\n\n操作系统知识点：线程162",
-    "slug": "线程知识点162"
+    "slug": "线程知识点162",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0274",
@@ -5751,7 +6003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点163\n\n操作系统知识点：调度163",
-    "slug": "调度知识点163"
+    "slug": "调度知识点163",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0275",
@@ -5772,7 +6025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点164\n\n操作系统知识点：同步164",
-    "slug": "同步知识点164"
+    "slug": "同步知识点164",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0276",
@@ -5793,7 +6047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点165\n\n操作系统知识点：死锁165",
-    "slug": "死锁知识点165"
+    "slug": "死锁知识点165",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0277",
@@ -5814,7 +6069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点166\n\n操作系统知识点：内存166",
-    "slug": "内存知识点166"
+    "slug": "内存知识点166",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0278",
@@ -5835,7 +6091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点167\n\n操作系统知识点：文件167",
-    "slug": "文件知识点167"
+    "slug": "文件知识点167",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0279",
@@ -5856,7 +6113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点168\n\n操作系统知识点：I/O168",
-    "slug": "i/o知识点168"
+    "slug": "i-o知识点168",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0280",
@@ -5877,7 +6135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点169\n\n操作系统知识点：Linux169",
-    "slug": "linux知识点169"
+    "slug": "linux知识点169",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0281",
@@ -5898,7 +6157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点170\n\n操作系统知识点：综合170",
-    "slug": "综合知识点170"
+    "slug": "综合知识点170",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0282",
@@ -5919,7 +6179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点171\n\n操作系统知识点：进程171",
-    "slug": "进程知识点171"
+    "slug": "进程知识点171",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0283",
@@ -5940,7 +6201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点172\n\n操作系统知识点：线程172",
-    "slug": "线程知识点172"
+    "slug": "线程知识点172",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0284",
@@ -5961,7 +6223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点173\n\n操作系统知识点：调度173",
-    "slug": "调度知识点173"
+    "slug": "调度知识点173",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0285",
@@ -5982,7 +6245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点174\n\n操作系统知识点：同步174",
-    "slug": "同步知识点174"
+    "slug": "同步知识点174",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0286",
@@ -6003,7 +6267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点175\n\n操作系统知识点：死锁175",
-    "slug": "死锁知识点175"
+    "slug": "死锁知识点175",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0287",
@@ -6024,7 +6289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点176\n\n操作系统知识点：内存176",
-    "slug": "内存知识点176"
+    "slug": "内存知识点176",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0288",
@@ -6045,7 +6311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点177\n\n操作系统知识点：文件177",
-    "slug": "文件知识点177"
+    "slug": "文件知识点177",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0289",
@@ -6066,7 +6333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点178\n\n操作系统知识点：I/O178",
-    "slug": "i/o知识点178"
+    "slug": "i-o知识点178",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0290",
@@ -6087,7 +6355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点179\n\n操作系统知识点：Linux179",
-    "slug": "linux知识点179"
+    "slug": "linux知识点179",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0291",
@@ -6108,7 +6377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点180\n\n操作系统知识点：综合180",
-    "slug": "综合知识点180"
+    "slug": "综合知识点180",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0292",
@@ -6129,7 +6399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点181\n\n操作系统知识点：进程181",
-    "slug": "进程知识点181"
+    "slug": "进程知识点181",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0293",
@@ -6150,7 +6421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点182\n\n操作系统知识点：线程182",
-    "slug": "线程知识点182"
+    "slug": "线程知识点182",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0294",
@@ -6171,7 +6443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点183\n\n操作系统知识点：调度183",
-    "slug": "调度知识点183"
+    "slug": "调度知识点183",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0295",
@@ -6192,7 +6465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点184\n\n操作系统知识点：同步184",
-    "slug": "同步知识点184"
+    "slug": "同步知识点184",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0296",
@@ -6213,7 +6487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点185\n\n操作系统知识点：死锁185",
-    "slug": "死锁知识点185"
+    "slug": "死锁知识点185",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0297",
@@ -6234,7 +6509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点186\n\n操作系统知识点：内存186",
-    "slug": "内存知识点186"
+    "slug": "内存知识点186",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0298",
@@ -6255,7 +6531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点187\n\n操作系统知识点：文件187",
-    "slug": "文件知识点187"
+    "slug": "文件知识点187",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0299",
@@ -6276,7 +6553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点188\n\n操作系统知识点：I/O188",
-    "slug": "i/o知识点188"
+    "slug": "i-o知识点188",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0300",
@@ -6297,7 +6575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点189\n\n操作系统知识点：Linux189",
-    "slug": "linux知识点189"
+    "slug": "linux知识点189",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0301",
@@ -6318,7 +6597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点190\n\n操作系统知识点：综合190",
-    "slug": "综合知识点190"
+    "slug": "综合知识点190",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0302",
@@ -6339,7 +6619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点191\n\n操作系统知识点：进程191",
-    "slug": "进程知识点191"
+    "slug": "进程知识点191",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0303",
@@ -6360,7 +6641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点192\n\n操作系统知识点：线程192",
-    "slug": "线程知识点192"
+    "slug": "线程知识点192",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0304",
@@ -6381,7 +6663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点193\n\n操作系统知识点：调度193",
-    "slug": "调度知识点193"
+    "slug": "调度知识点193",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0305",
@@ -6402,7 +6685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点194\n\n操作系统知识点：同步194",
-    "slug": "同步知识点194"
+    "slug": "同步知识点194",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0306",
@@ -6423,7 +6707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点195\n\n操作系统知识点：死锁195",
-    "slug": "死锁知识点195"
+    "slug": "死锁知识点195",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0307",
@@ -6444,7 +6729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点196\n\n操作系统知识点：内存196",
-    "slug": "内存知识点196"
+    "slug": "内存知识点196",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0308",
@@ -6465,7 +6751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点197\n\n操作系统知识点：文件197",
-    "slug": "文件知识点197"
+    "slug": "文件知识点197",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0309",
@@ -6486,7 +6773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点198\n\n操作系统知识点：I/O198",
-    "slug": "i/o知识点198"
+    "slug": "i-o知识点198",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0310",
@@ -6507,7 +6795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点199\n\n操作系统知识点：Linux199",
-    "slug": "linux知识点199"
+    "slug": "linux知识点199",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0311",
@@ -6528,7 +6817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点200\n\n操作系统知识点：综合200",
-    "slug": "综合知识点200"
+    "slug": "综合知识点200",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0312",
@@ -6549,7 +6839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点201\n\n操作系统知识点：进程201",
-    "slug": "进程知识点201"
+    "slug": "进程知识点201",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0313",
@@ -6570,7 +6861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点202\n\n操作系统知识点：线程202",
-    "slug": "线程知识点202"
+    "slug": "线程知识点202",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0314",
@@ -6591,7 +6883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点203\n\n操作系统知识点：调度203",
-    "slug": "调度知识点203"
+    "slug": "调度知识点203",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0315",
@@ -6612,7 +6905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点204\n\n操作系统知识点：同步204",
-    "slug": "同步知识点204"
+    "slug": "同步知识点204",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0316",
@@ -6633,7 +6927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点205\n\n操作系统知识点：死锁205",
-    "slug": "死锁知识点205"
+    "slug": "死锁知识点205",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0317",
@@ -6654,7 +6949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点206\n\n操作系统知识点：内存206",
-    "slug": "内存知识点206"
+    "slug": "内存知识点206",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0318",
@@ -6675,7 +6971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点207\n\n操作系统知识点：文件207",
-    "slug": "文件知识点207"
+    "slug": "文件知识点207",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0319",
@@ -6696,7 +6993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点208\n\n操作系统知识点：I/O208",
-    "slug": "i/o知识点208"
+    "slug": "i-o知识点208",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0320",
@@ -6717,7 +7015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点209\n\n操作系统知识点：Linux209",
-    "slug": "linux知识点209"
+    "slug": "linux知识点209",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0321",
@@ -6738,7 +7037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点210\n\n操作系统知识点：综合210",
-    "slug": "综合知识点210"
+    "slug": "综合知识点210",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0322",
@@ -6759,7 +7059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点211\n\n操作系统知识点：进程211",
-    "slug": "进程知识点211"
+    "slug": "进程知识点211",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0323",
@@ -6780,7 +7081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点212\n\n操作系统知识点：线程212",
-    "slug": "线程知识点212"
+    "slug": "线程知识点212",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0324",
@@ -6801,7 +7103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点213\n\n操作系统知识点：调度213",
-    "slug": "调度知识点213"
+    "slug": "调度知识点213",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0325",
@@ -6822,7 +7125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点214\n\n操作系统知识点：同步214",
-    "slug": "同步知识点214"
+    "slug": "同步知识点214",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0326",
@@ -6843,7 +7147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点215\n\n操作系统知识点：死锁215",
-    "slug": "死锁知识点215"
+    "slug": "死锁知识点215",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0327",
@@ -6864,7 +7169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点216\n\n操作系统知识点：内存216",
-    "slug": "内存知识点216"
+    "slug": "内存知识点216",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0328",
@@ -6885,7 +7191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点217\n\n操作系统知识点：文件217",
-    "slug": "文件知识点217"
+    "slug": "文件知识点217",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0329",
@@ -6906,7 +7213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点218\n\n操作系统知识点：I/O218",
-    "slug": "i/o知识点218"
+    "slug": "i-o知识点218",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0330",
@@ -6927,7 +7235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点219\n\n操作系统知识点：Linux219",
-    "slug": "linux知识点219"
+    "slug": "linux知识点219",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0331",
@@ -6948,7 +7257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点220\n\n操作系统知识点：综合220",
-    "slug": "综合知识点220"
+    "slug": "综合知识点220",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0332",
@@ -6969,7 +7279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点221\n\n操作系统知识点：进程221",
-    "slug": "进程知识点221"
+    "slug": "进程知识点221",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0333",
@@ -6990,7 +7301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点222\n\n操作系统知识点：线程222",
-    "slug": "线程知识点222"
+    "slug": "线程知识点222",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0334",
@@ -7011,7 +7323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点223\n\n操作系统知识点：调度223",
-    "slug": "调度知识点223"
+    "slug": "调度知识点223",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0335",
@@ -7032,7 +7345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点224\n\n操作系统知识点：同步224",
-    "slug": "同步知识点224"
+    "slug": "同步知识点224",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0336",
@@ -7053,7 +7367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点225\n\n操作系统知识点：死锁225",
-    "slug": "死锁知识点225"
+    "slug": "死锁知识点225",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0337",
@@ -7074,7 +7389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点226\n\n操作系统知识点：内存226",
-    "slug": "内存知识点226"
+    "slug": "内存知识点226",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0338",
@@ -7095,7 +7411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点227\n\n操作系统知识点：文件227",
-    "slug": "文件知识点227"
+    "slug": "文件知识点227",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0339",
@@ -7116,7 +7433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点228\n\n操作系统知识点：I/O228",
-    "slug": "i/o知识点228"
+    "slug": "i-o知识点228",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0340",
@@ -7137,7 +7455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点229\n\n操作系统知识点：Linux229",
-    "slug": "linux知识点229"
+    "slug": "linux知识点229",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0341",
@@ -7158,7 +7477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点230\n\n操作系统知识点：综合230",
-    "slug": "综合知识点230"
+    "slug": "综合知识点230",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0342",
@@ -7179,7 +7499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点231\n\n操作系统知识点：进程231",
-    "slug": "进程知识点231"
+    "slug": "进程知识点231",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0343",
@@ -7200,7 +7521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点232\n\n操作系统知识点：线程232",
-    "slug": "线程知识点232"
+    "slug": "线程知识点232",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0344",
@@ -7221,7 +7543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点233\n\n操作系统知识点：调度233",
-    "slug": "调度知识点233"
+    "slug": "调度知识点233",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0345",
@@ -7242,7 +7565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点234\n\n操作系统知识点：同步234",
-    "slug": "同步知识点234"
+    "slug": "同步知识点234",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0346",
@@ -7263,7 +7587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点235\n\n操作系统知识点：死锁235",
-    "slug": "死锁知识点235"
+    "slug": "死锁知识点235",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0347",
@@ -7284,7 +7609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点236\n\n操作系统知识点：内存236",
-    "slug": "内存知识点236"
+    "slug": "内存知识点236",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0348",
@@ -7305,7 +7631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点237\n\n操作系统知识点：文件237",
-    "slug": "文件知识点237"
+    "slug": "文件知识点237",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0349",
@@ -7326,7 +7653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点238\n\n操作系统知识点：I/O238",
-    "slug": "i/o知识点238"
+    "slug": "i-o知识点238",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0350",
@@ -7347,7 +7675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点239\n\n操作系统知识点：Linux239",
-    "slug": "linux知识点239"
+    "slug": "linux知识点239",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0351",
@@ -7368,7 +7697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点240\n\n操作系统知识点：综合240",
-    "slug": "综合知识点240"
+    "slug": "综合知识点240",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0352",
@@ -7389,7 +7719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点241\n\n操作系统知识点：进程241",
-    "slug": "进程知识点241"
+    "slug": "进程知识点241",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0353",
@@ -7410,7 +7741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点242\n\n操作系统知识点：线程242",
-    "slug": "线程知识点242"
+    "slug": "线程知识点242",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0354",
@@ -7431,7 +7763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点243\n\n操作系统知识点：调度243",
-    "slug": "调度知识点243"
+    "slug": "调度知识点243",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0355",
@@ -7452,7 +7785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点244\n\n操作系统知识点：同步244",
-    "slug": "同步知识点244"
+    "slug": "同步知识点244",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0356",
@@ -7473,7 +7807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点245\n\n操作系统知识点：死锁245",
-    "slug": "死锁知识点245"
+    "slug": "死锁知识点245",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0357",
@@ -7494,7 +7829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点246\n\n操作系统知识点：内存246",
-    "slug": "内存知识点246"
+    "slug": "内存知识点246",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0358",
@@ -7515,7 +7851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点247\n\n操作系统知识点：文件247",
-    "slug": "文件知识点247"
+    "slug": "文件知识点247",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0359",
@@ -7536,7 +7873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点248\n\n操作系统知识点：I/O248",
-    "slug": "i/o知识点248"
+    "slug": "i-o知识点248",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0360",
@@ -7557,7 +7895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点249\n\n操作系统知识点：Linux249",
-    "slug": "linux知识点249"
+    "slug": "linux知识点249",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0361",
@@ -7578,7 +7917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点250\n\n操作系统知识点：综合250",
-    "slug": "综合知识点250"
+    "slug": "综合知识点250",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0362",
@@ -7599,7 +7939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点251\n\n操作系统知识点：进程251",
-    "slug": "进程知识点251"
+    "slug": "进程知识点251",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0363",
@@ -7620,7 +7961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点252\n\n操作系统知识点：线程252",
-    "slug": "线程知识点252"
+    "slug": "线程知识点252",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0364",
@@ -7641,7 +7983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点253\n\n操作系统知识点：调度253",
-    "slug": "调度知识点253"
+    "slug": "调度知识点253",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0365",
@@ -7662,7 +8005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点254\n\n操作系统知识点：同步254",
-    "slug": "同步知识点254"
+    "slug": "同步知识点254",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0366",
@@ -7683,7 +8027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点255\n\n操作系统知识点：死锁255",
-    "slug": "死锁知识点255"
+    "slug": "死锁知识点255",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0367",
@@ -7704,7 +8049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点256\n\n操作系统知识点：内存256",
-    "slug": "内存知识点256"
+    "slug": "内存知识点256",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0368",
@@ -7725,7 +8071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点257\n\n操作系统知识点：文件257",
-    "slug": "文件知识点257"
+    "slug": "文件知识点257",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0369",
@@ -7746,7 +8093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点258\n\n操作系统知识点：I/O258",
-    "slug": "i/o知识点258"
+    "slug": "i-o知识点258",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0370",
@@ -7767,7 +8115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点259\n\n操作系统知识点：Linux259",
-    "slug": "linux知识点259"
+    "slug": "linux知识点259",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0371",
@@ -7788,7 +8137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点260\n\n操作系统知识点：综合260",
-    "slug": "综合知识点260"
+    "slug": "综合知识点260",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0372",
@@ -7809,7 +8159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点261\n\n操作系统知识点：进程261",
-    "slug": "进程知识点261"
+    "slug": "进程知识点261",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0373",
@@ -7830,7 +8181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点262\n\n操作系统知识点：线程262",
-    "slug": "线程知识点262"
+    "slug": "线程知识点262",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0374",
@@ -7851,7 +8203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点263\n\n操作系统知识点：调度263",
-    "slug": "调度知识点263"
+    "slug": "调度知识点263",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0375",
@@ -7872,7 +8225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点264\n\n操作系统知识点：同步264",
-    "slug": "同步知识点264"
+    "slug": "同步知识点264",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0376",
@@ -7893,7 +8247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点265\n\n操作系统知识点：死锁265",
-    "slug": "死锁知识点265"
+    "slug": "死锁知识点265",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0377",
@@ -7914,7 +8269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点266\n\n操作系统知识点：内存266",
-    "slug": "内存知识点266"
+    "slug": "内存知识点266",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0378",
@@ -7935,7 +8291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点267\n\n操作系统知识点：文件267",
-    "slug": "文件知识点267"
+    "slug": "文件知识点267",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0379",
@@ -7956,7 +8313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点268\n\n操作系统知识点：I/O268",
-    "slug": "i/o知识点268"
+    "slug": "i-o知识点268",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0380",
@@ -7977,7 +8335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点269\n\n操作系统知识点：Linux269",
-    "slug": "linux知识点269"
+    "slug": "linux知识点269",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0381",
@@ -7998,7 +8357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点270\n\n操作系统知识点：综合270",
-    "slug": "综合知识点270"
+    "slug": "综合知识点270",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0382",
@@ -8019,7 +8379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点271\n\n操作系统知识点：进程271",
-    "slug": "进程知识点271"
+    "slug": "进程知识点271",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0383",
@@ -8040,7 +8401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点272\n\n操作系统知识点：线程272",
-    "slug": "线程知识点272"
+    "slug": "线程知识点272",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0384",
@@ -8061,7 +8423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点273\n\n操作系统知识点：调度273",
-    "slug": "调度知识点273"
+    "slug": "调度知识点273",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0385",
@@ -8082,7 +8445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点274\n\n操作系统知识点：同步274",
-    "slug": "同步知识点274"
+    "slug": "同步知识点274",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0386",
@@ -8103,7 +8467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点275\n\n操作系统知识点：死锁275",
-    "slug": "死锁知识点275"
+    "slug": "死锁知识点275",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0387",
@@ -8124,7 +8489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点276\n\n操作系统知识点：内存276",
-    "slug": "内存知识点276"
+    "slug": "内存知识点276",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0388",
@@ -8145,7 +8511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点277\n\n操作系统知识点：文件277",
-    "slug": "文件知识点277"
+    "slug": "文件知识点277",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0389",
@@ -8166,7 +8533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点278\n\n操作系统知识点：I/O278",
-    "slug": "i/o知识点278"
+    "slug": "i-o知识点278",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0390",
@@ -8187,7 +8555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点279\n\n操作系统知识点：Linux279",
-    "slug": "linux知识点279"
+    "slug": "linux知识点279",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0391",
@@ -8208,7 +8577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点280\n\n操作系统知识点：综合280",
-    "slug": "综合知识点280"
+    "slug": "综合知识点280",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0392",
@@ -8229,7 +8599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点281\n\n操作系统知识点：进程281",
-    "slug": "进程知识点281"
+    "slug": "进程知识点281",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0393",
@@ -8250,7 +8621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点282\n\n操作系统知识点：线程282",
-    "slug": "线程知识点282"
+    "slug": "线程知识点282",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0394",
@@ -8271,7 +8643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点283\n\n操作系统知识点：调度283",
-    "slug": "调度知识点283"
+    "slug": "调度知识点283",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0395",
@@ -8292,7 +8665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点284\n\n操作系统知识点：同步284",
-    "slug": "同步知识点284"
+    "slug": "同步知识点284",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0396",
@@ -8313,7 +8687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点285\n\n操作系统知识点：死锁285",
-    "slug": "死锁知识点285"
+    "slug": "死锁知识点285",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0397",
@@ -8334,7 +8709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点286\n\n操作系统知识点：内存286",
-    "slug": "内存知识点286"
+    "slug": "内存知识点286",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0398",
@@ -8355,7 +8731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点287\n\n操作系统知识点：文件287",
-    "slug": "文件知识点287"
+    "slug": "文件知识点287",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0399",
@@ -8376,7 +8753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点288\n\n操作系统知识点：I/O288",
-    "slug": "i/o知识点288"
+    "slug": "i-o知识点288",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0400",
@@ -8397,7 +8775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点289\n\n操作系统知识点：Linux289",
-    "slug": "linux知识点289"
+    "slug": "linux知识点289",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0401",
@@ -8418,7 +8797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点290\n\n操作系统知识点：综合290",
-    "slug": "综合知识点290"
+    "slug": "综合知识点290",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0402",
@@ -8439,7 +8819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点291\n\n操作系统知识点：进程291",
-    "slug": "进程知识点291"
+    "slug": "进程知识点291",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0403",
@@ -8460,7 +8841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点292\n\n操作系统知识点：线程292",
-    "slug": "线程知识点292"
+    "slug": "线程知识点292",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0404",
@@ -8481,7 +8863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点293\n\n操作系统知识点：调度293",
-    "slug": "调度知识点293"
+    "slug": "调度知识点293",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0405",
@@ -8502,7 +8885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点294\n\n操作系统知识点：同步294",
-    "slug": "同步知识点294"
+    "slug": "同步知识点294",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0406",
@@ -8523,7 +8907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点295\n\n操作系统知识点：死锁295",
-    "slug": "死锁知识点295"
+    "slug": "死锁知识点295",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0407",
@@ -8544,7 +8929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点296\n\n操作系统知识点：内存296",
-    "slug": "内存知识点296"
+    "slug": "内存知识点296",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0408",
@@ -8565,7 +8951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点297\n\n操作系统知识点：文件297",
-    "slug": "文件知识点297"
+    "slug": "文件知识点297",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0409",
@@ -8586,7 +8973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点298\n\n操作系统知识点：I/O298",
-    "slug": "i/o知识点298"
+    "slug": "i-o知识点298",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0410",
@@ -8607,7 +8995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点299\n\n操作系统知识点：Linux299",
-    "slug": "linux知识点299"
+    "slug": "linux知识点299",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0411",
@@ -8628,7 +9017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点300\n\n操作系统知识点：综合300",
-    "slug": "综合知识点300"
+    "slug": "综合知识点300",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0412",
@@ -8649,7 +9039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点301\n\n操作系统知识点：进程301",
-    "slug": "进程知识点301"
+    "slug": "进程知识点301",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0413",
@@ -8670,7 +9061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点302\n\n操作系统知识点：线程302",
-    "slug": "线程知识点302"
+    "slug": "线程知识点302",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0414",
@@ -8691,7 +9083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点303\n\n操作系统知识点：调度303",
-    "slug": "调度知识点303"
+    "slug": "调度知识点303",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0415",
@@ -8712,7 +9105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点304\n\n操作系统知识点：同步304",
-    "slug": "同步知识点304"
+    "slug": "同步知识点304",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0416",
@@ -8733,7 +9127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点305\n\n操作系统知识点：死锁305",
-    "slug": "死锁知识点305"
+    "slug": "死锁知识点305",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0417",
@@ -8754,7 +9149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点306\n\n操作系统知识点：内存306",
-    "slug": "内存知识点306"
+    "slug": "内存知识点306",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0418",
@@ -8775,7 +9171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点307\n\n操作系统知识点：文件307",
-    "slug": "文件知识点307"
+    "slug": "文件知识点307",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0419",
@@ -8796,7 +9193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点308\n\n操作系统知识点：I/O308",
-    "slug": "i/o知识点308"
+    "slug": "i-o知识点308",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0420",
@@ -8817,7 +9215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点309\n\n操作系统知识点：Linux309",
-    "slug": "linux知识点309"
+    "slug": "linux知识点309",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0421",
@@ -8838,7 +9237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点310\n\n操作系统知识点：综合310",
-    "slug": "综合知识点310"
+    "slug": "综合知识点310",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0422",
@@ -8859,7 +9259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点311\n\n操作系统知识点：进程311",
-    "slug": "进程知识点311"
+    "slug": "进程知识点311",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0423",
@@ -8880,7 +9281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点312\n\n操作系统知识点：线程312",
-    "slug": "线程知识点312"
+    "slug": "线程知识点312",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0424",
@@ -8901,7 +9303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点313\n\n操作系统知识点：调度313",
-    "slug": "调度知识点313"
+    "slug": "调度知识点313",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0425",
@@ -8922,7 +9325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点314\n\n操作系统知识点：同步314",
-    "slug": "同步知识点314"
+    "slug": "同步知识点314",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0426",
@@ -8943,7 +9347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点315\n\n操作系统知识点：死锁315",
-    "slug": "死锁知识点315"
+    "slug": "死锁知识点315",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0427",
@@ -8964,7 +9369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点316\n\n操作系统知识点：内存316",
-    "slug": "内存知识点316"
+    "slug": "内存知识点316",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0428",
@@ -8985,7 +9391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点317\n\n操作系统知识点：文件317",
-    "slug": "文件知识点317"
+    "slug": "文件知识点317",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0429",
@@ -9006,7 +9413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点318\n\n操作系统知识点：I/O318",
-    "slug": "i/o知识点318"
+    "slug": "i-o知识点318",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0430",
@@ -9027,7 +9435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点319\n\n操作系统知识点：Linux319",
-    "slug": "linux知识点319"
+    "slug": "linux知识点319",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0431",
@@ -9048,7 +9457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点320\n\n操作系统知识点：综合320",
-    "slug": "综合知识点320"
+    "slug": "综合知识点320",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0432",
@@ -9069,7 +9479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点321\n\n操作系统知识点：进程321",
-    "slug": "进程知识点321"
+    "slug": "进程知识点321",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0433",
@@ -9090,7 +9501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点322\n\n操作系统知识点：线程322",
-    "slug": "线程知识点322"
+    "slug": "线程知识点322",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0434",
@@ -9111,7 +9523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点323\n\n操作系统知识点：调度323",
-    "slug": "调度知识点323"
+    "slug": "调度知识点323",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0435",
@@ -9132,7 +9545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点324\n\n操作系统知识点：同步324",
-    "slug": "同步知识点324"
+    "slug": "同步知识点324",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0436",
@@ -9153,7 +9567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点325\n\n操作系统知识点：死锁325",
-    "slug": "死锁知识点325"
+    "slug": "死锁知识点325",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0437",
@@ -9174,7 +9589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点326\n\n操作系统知识点：内存326",
-    "slug": "内存知识点326"
+    "slug": "内存知识点326",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0438",
@@ -9195,7 +9611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点327\n\n操作系统知识点：文件327",
-    "slug": "文件知识点327"
+    "slug": "文件知识点327",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0439",
@@ -9216,7 +9633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点328\n\n操作系统知识点：I/O328",
-    "slug": "i/o知识点328"
+    "slug": "i-o知识点328",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0440",
@@ -9237,7 +9655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点329\n\n操作系统知识点：Linux329",
-    "slug": "linux知识点329"
+    "slug": "linux知识点329",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0441",
@@ -9258,7 +9677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点330\n\n操作系统知识点：综合330",
-    "slug": "综合知识点330"
+    "slug": "综合知识点330",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0442",
@@ -9279,7 +9699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点331\n\n操作系统知识点：进程331",
-    "slug": "进程知识点331"
+    "slug": "进程知识点331",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0443",
@@ -9300,7 +9721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点332\n\n操作系统知识点：线程332",
-    "slug": "线程知识点332"
+    "slug": "线程知识点332",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0444",
@@ -9321,7 +9743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点333\n\n操作系统知识点：调度333",
-    "slug": "调度知识点333"
+    "slug": "调度知识点333",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0445",
@@ -9342,7 +9765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点334\n\n操作系统知识点：同步334",
-    "slug": "同步知识点334"
+    "slug": "同步知识点334",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0446",
@@ -9363,7 +9787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点335\n\n操作系统知识点：死锁335",
-    "slug": "死锁知识点335"
+    "slug": "死锁知识点335",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0447",
@@ -9384,7 +9809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点336\n\n操作系统知识点：内存336",
-    "slug": "内存知识点336"
+    "slug": "内存知识点336",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0448",
@@ -9405,7 +9831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点337\n\n操作系统知识点：文件337",
-    "slug": "文件知识点337"
+    "slug": "文件知识点337",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0449",
@@ -9426,7 +9853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点338\n\n操作系统知识点：I/O338",
-    "slug": "i/o知识点338"
+    "slug": "i-o知识点338",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0450",
@@ -9447,7 +9875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点339\n\n操作系统知识点：Linux339",
-    "slug": "linux知识点339"
+    "slug": "linux知识点339",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0451",
@@ -9468,7 +9897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点340\n\n操作系统知识点：综合340",
-    "slug": "综合知识点340"
+    "slug": "综合知识点340",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0452",
@@ -9489,7 +9919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点341\n\n操作系统知识点：进程341",
-    "slug": "进程知识点341"
+    "slug": "进程知识点341",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0453",
@@ -9510,7 +9941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点342\n\n操作系统知识点：线程342",
-    "slug": "线程知识点342"
+    "slug": "线程知识点342",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0454",
@@ -9531,7 +9963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点343\n\n操作系统知识点：调度343",
-    "slug": "调度知识点343"
+    "slug": "调度知识点343",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0455",
@@ -9552,7 +9985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点344\n\n操作系统知识点：同步344",
-    "slug": "同步知识点344"
+    "slug": "同步知识点344",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0456",
@@ -9573,7 +10007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点345\n\n操作系统知识点：死锁345",
-    "slug": "死锁知识点345"
+    "slug": "死锁知识点345",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0457",
@@ -9594,7 +10029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点346\n\n操作系统知识点：内存346",
-    "slug": "内存知识点346"
+    "slug": "内存知识点346",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0458",
@@ -9615,7 +10051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点347\n\n操作系统知识点：文件347",
-    "slug": "文件知识点347"
+    "slug": "文件知识点347",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0459",
@@ -9636,7 +10073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点348\n\n操作系统知识点：I/O348",
-    "slug": "i/o知识点348"
+    "slug": "i-o知识点348",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0460",
@@ -9657,7 +10095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点349\n\n操作系统知识点：Linux349",
-    "slug": "linux知识点349"
+    "slug": "linux知识点349",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0461",
@@ -9678,7 +10117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点350\n\n操作系统知识点：综合350",
-    "slug": "综合知识点350"
+    "slug": "综合知识点350",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0462",
@@ -9699,7 +10139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点351\n\n操作系统知识点：进程351",
-    "slug": "进程知识点351"
+    "slug": "进程知识点351",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0463",
@@ -9720,7 +10161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点352\n\n操作系统知识点：线程352",
-    "slug": "线程知识点352"
+    "slug": "线程知识点352",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0464",
@@ -9741,7 +10183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点353\n\n操作系统知识点：调度353",
-    "slug": "调度知识点353"
+    "slug": "调度知识点353",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0465",
@@ -9762,7 +10205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点354\n\n操作系统知识点：同步354",
-    "slug": "同步知识点354"
+    "slug": "同步知识点354",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0466",
@@ -9783,7 +10227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点355\n\n操作系统知识点：死锁355",
-    "slug": "死锁知识点355"
+    "slug": "死锁知识点355",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0467",
@@ -9804,7 +10249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点356\n\n操作系统知识点：内存356",
-    "slug": "内存知识点356"
+    "slug": "内存知识点356",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0468",
@@ -9825,7 +10271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点357\n\n操作系统知识点：文件357",
-    "slug": "文件知识点357"
+    "slug": "文件知识点357",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0469",
@@ -9846,7 +10293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点358\n\n操作系统知识点：I/O358",
-    "slug": "i/o知识点358"
+    "slug": "i-o知识点358",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0470",
@@ -9867,7 +10315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点359\n\n操作系统知识点：Linux359",
-    "slug": "linux知识点359"
+    "slug": "linux知识点359",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0471",
@@ -9888,7 +10337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点360\n\n操作系统知识点：综合360",
-    "slug": "综合知识点360"
+    "slug": "综合知识点360",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0472",
@@ -9909,7 +10359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点361\n\n操作系统知识点：进程361",
-    "slug": "进程知识点361"
+    "slug": "进程知识点361",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0473",
@@ -9930,7 +10381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点362\n\n操作系统知识点：线程362",
-    "slug": "线程知识点362"
+    "slug": "线程知识点362",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0474",
@@ -9951,7 +10403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点363\n\n操作系统知识点：调度363",
-    "slug": "调度知识点363"
+    "slug": "调度知识点363",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0475",
@@ -9972,7 +10425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点364\n\n操作系统知识点：同步364",
-    "slug": "同步知识点364"
+    "slug": "同步知识点364",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0476",
@@ -9993,7 +10447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点365\n\n操作系统知识点：死锁365",
-    "slug": "死锁知识点365"
+    "slug": "死锁知识点365",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0477",
@@ -10014,7 +10469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点366\n\n操作系统知识点：内存366",
-    "slug": "内存知识点366"
+    "slug": "内存知识点366",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0478",
@@ -10035,7 +10491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点367\n\n操作系统知识点：文件367",
-    "slug": "文件知识点367"
+    "slug": "文件知识点367",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0479",
@@ -10056,7 +10513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点368\n\n操作系统知识点：I/O368",
-    "slug": "i/o知识点368"
+    "slug": "i-o知识点368",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0480",
@@ -10077,7 +10535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点369\n\n操作系统知识点：Linux369",
-    "slug": "linux知识点369"
+    "slug": "linux知识点369",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0481",
@@ -10098,7 +10557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点370\n\n操作系统知识点：综合370",
-    "slug": "综合知识点370"
+    "slug": "综合知识点370",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0482",
@@ -10119,7 +10579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点371\n\n操作系统知识点：进程371",
-    "slug": "进程知识点371"
+    "slug": "进程知识点371",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0483",
@@ -10140,7 +10601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点372\n\n操作系统知识点：线程372",
-    "slug": "线程知识点372"
+    "slug": "线程知识点372",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0484",
@@ -10161,7 +10623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点373\n\n操作系统知识点：调度373",
-    "slug": "调度知识点373"
+    "slug": "调度知识点373",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0485",
@@ -10182,7 +10645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点374\n\n操作系统知识点：同步374",
-    "slug": "同步知识点374"
+    "slug": "同步知识点374",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0486",
@@ -10203,7 +10667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点375\n\n操作系统知识点：死锁375",
-    "slug": "死锁知识点375"
+    "slug": "死锁知识点375",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0487",
@@ -10224,7 +10689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点376\n\n操作系统知识点：内存376",
-    "slug": "内存知识点376"
+    "slug": "内存知识点376",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0488",
@@ -10245,7 +10711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点377\n\n操作系统知识点：文件377",
-    "slug": "文件知识点377"
+    "slug": "文件知识点377",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0489",
@@ -10266,7 +10733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点378\n\n操作系统知识点：I/O378",
-    "slug": "i/o知识点378"
+    "slug": "i-o知识点378",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0490",
@@ -10287,7 +10755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点379\n\n操作系统知识点：Linux379",
-    "slug": "linux知识点379"
+    "slug": "linux知识点379",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0491",
@@ -10308,7 +10777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点380\n\n操作系统知识点：综合380",
-    "slug": "综合知识点380"
+    "slug": "综合知识点380",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0492",
@@ -10329,7 +10799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点381\n\n操作系统知识点：进程381",
-    "slug": "进程知识点381"
+    "slug": "进程知识点381",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0493",
@@ -10350,7 +10821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点382\n\n操作系统知识点：线程382",
-    "slug": "线程知识点382"
+    "slug": "线程知识点382",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0494",
@@ -10371,7 +10843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点383\n\n操作系统知识点：调度383",
-    "slug": "调度知识点383"
+    "slug": "调度知识点383",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0495",
@@ -10392,7 +10865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点384\n\n操作系统知识点：同步384",
-    "slug": "同步知识点384"
+    "slug": "同步知识点384",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0496",
@@ -10413,7 +10887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点385\n\n操作系统知识点：死锁385",
-    "slug": "死锁知识点385"
+    "slug": "死锁知识点385",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0497",
@@ -10434,7 +10909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点386\n\n操作系统知识点：内存386",
-    "slug": "内存知识点386"
+    "slug": "内存知识点386",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0498",
@@ -10455,7 +10931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点387\n\n操作系统知识点：文件387",
-    "slug": "文件知识点387"
+    "slug": "文件知识点387",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0499",
@@ -10476,7 +10953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点388\n\n操作系统知识点：I/O388",
-    "slug": "i/o知识点388"
+    "slug": "i-o知识点388",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0500",
@@ -10497,7 +10975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点389\n\n操作系统知识点：Linux389",
-    "slug": "linux知识点389"
+    "slug": "linux知识点389",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0501",
@@ -10518,7 +10997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点390\n\n操作系统知识点：综合390",
-    "slug": "综合知识点390"
+    "slug": "综合知识点390",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0502",
@@ -10539,7 +11019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点391\n\n操作系统知识点：进程391",
-    "slug": "进程知识点391"
+    "slug": "进程知识点391",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0503",
@@ -10560,7 +11041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点392\n\n操作系统知识点：线程392",
-    "slug": "线程知识点392"
+    "slug": "线程知识点392",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0504",
@@ -10581,7 +11063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点393\n\n操作系统知识点：调度393",
-    "slug": "调度知识点393"
+    "slug": "调度知识点393",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0505",
@@ -10602,7 +11085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点394\n\n操作系统知识点：同步394",
-    "slug": "同步知识点394"
+    "slug": "同步知识点394",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0506",
@@ -10623,7 +11107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点395\n\n操作系统知识点：死锁395",
-    "slug": "死锁知识点395"
+    "slug": "死锁知识点395",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0507",
@@ -10644,7 +11129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点396\n\n操作系统知识点：内存396",
-    "slug": "内存知识点396"
+    "slug": "内存知识点396",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0508",
@@ -10665,7 +11151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点397\n\n操作系统知识点：文件397",
-    "slug": "文件知识点397"
+    "slug": "文件知识点397",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0509",
@@ -10686,7 +11173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点398\n\n操作系统知识点：I/O398",
-    "slug": "i/o知识点398"
+    "slug": "i-o知识点398",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0510",
@@ -10707,7 +11195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点399\n\n操作系统知识点：Linux399",
-    "slug": "linux知识点399"
+    "slug": "linux知识点399",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0511",
@@ -10728,7 +11217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点400\n\n操作系统知识点：综合400",
-    "slug": "综合知识点400"
+    "slug": "综合知识点400",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0512",
@@ -10749,7 +11239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点401\n\n操作系统知识点：进程401",
-    "slug": "进程知识点401"
+    "slug": "进程知识点401",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0513",
@@ -10770,7 +11261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点402\n\n操作系统知识点：线程402",
-    "slug": "线程知识点402"
+    "slug": "线程知识点402",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0514",
@@ -10791,7 +11283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点403\n\n操作系统知识点：调度403",
-    "slug": "调度知识点403"
+    "slug": "调度知识点403",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0515",
@@ -10812,7 +11305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点404\n\n操作系统知识点：同步404",
-    "slug": "同步知识点404"
+    "slug": "同步知识点404",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0516",
@@ -10833,7 +11327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点405\n\n操作系统知识点：死锁405",
-    "slug": "死锁知识点405"
+    "slug": "死锁知识点405",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0517",
@@ -10854,7 +11349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点406\n\n操作系统知识点：内存406",
-    "slug": "内存知识点406"
+    "slug": "内存知识点406",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0518",
@@ -10875,7 +11371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点407\n\n操作系统知识点：文件407",
-    "slug": "文件知识点407"
+    "slug": "文件知识点407",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0519",
@@ -10896,7 +11393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点408\n\n操作系统知识点：I/O408",
-    "slug": "i/o知识点408"
+    "slug": "i-o知识点408",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0520",
@@ -10917,7 +11415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点409\n\n操作系统知识点：Linux409",
-    "slug": "linux知识点409"
+    "slug": "linux知识点409",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0521",
@@ -10938,7 +11437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点410\n\n操作系统知识点：综合410",
-    "slug": "综合知识点410"
+    "slug": "综合知识点410",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0522",
@@ -10959,7 +11459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点411\n\n操作系统知识点：进程411",
-    "slug": "进程知识点411"
+    "slug": "进程知识点411",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0523",
@@ -10980,7 +11481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点412\n\n操作系统知识点：线程412",
-    "slug": "线程知识点412"
+    "slug": "线程知识点412",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0524",
@@ -11001,7 +11503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点413\n\n操作系统知识点：调度413",
-    "slug": "调度知识点413"
+    "slug": "调度知识点413",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0525",
@@ -11022,7 +11525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点414\n\n操作系统知识点：同步414",
-    "slug": "同步知识点414"
+    "slug": "同步知识点414",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0526",
@@ -11043,7 +11547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点415\n\n操作系统知识点：死锁415",
-    "slug": "死锁知识点415"
+    "slug": "死锁知识点415",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0527",
@@ -11064,7 +11569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点416\n\n操作系统知识点：内存416",
-    "slug": "内存知识点416"
+    "slug": "内存知识点416",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0528",
@@ -11085,7 +11591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点417\n\n操作系统知识点：文件417",
-    "slug": "文件知识点417"
+    "slug": "文件知识点417",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0529",
@@ -11106,7 +11613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点418\n\n操作系统知识点：I/O418",
-    "slug": "i/o知识点418"
+    "slug": "i-o知识点418",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0530",
@@ -11127,7 +11635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点419\n\n操作系统知识点：Linux419",
-    "slug": "linux知识点419"
+    "slug": "linux知识点419",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0531",
@@ -11148,7 +11657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点420\n\n操作系统知识点：综合420",
-    "slug": "综合知识点420"
+    "slug": "综合知识点420",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0532",
@@ -11169,7 +11679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点421\n\n操作系统知识点：进程421",
-    "slug": "进程知识点421"
+    "slug": "进程知识点421",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0533",
@@ -11190,7 +11701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点422\n\n操作系统知识点：线程422",
-    "slug": "线程知识点422"
+    "slug": "线程知识点422",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0534",
@@ -11211,7 +11723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点423\n\n操作系统知识点：调度423",
-    "slug": "调度知识点423"
+    "slug": "调度知识点423",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0535",
@@ -11232,7 +11745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点424\n\n操作系统知识点：同步424",
-    "slug": "同步知识点424"
+    "slug": "同步知识点424",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0536",
@@ -11253,7 +11767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点425\n\n操作系统知识点：死锁425",
-    "slug": "死锁知识点425"
+    "slug": "死锁知识点425",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0537",
@@ -11274,7 +11789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点426\n\n操作系统知识点：内存426",
-    "slug": "内存知识点426"
+    "slug": "内存知识点426",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0538",
@@ -11295,7 +11811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点427\n\n操作系统知识点：文件427",
-    "slug": "文件知识点427"
+    "slug": "文件知识点427",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0539",
@@ -11316,7 +11833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点428\n\n操作系统知识点：I/O428",
-    "slug": "i/o知识点428"
+    "slug": "i-o知识点428",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0540",
@@ -11337,7 +11855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点429\n\n操作系统知识点：Linux429",
-    "slug": "linux知识点429"
+    "slug": "linux知识点429",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0541",
@@ -11358,7 +11877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点430\n\n操作系统知识点：综合430",
-    "slug": "综合知识点430"
+    "slug": "综合知识点430",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0542",
@@ -11379,7 +11899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点431\n\n操作系统知识点：进程431",
-    "slug": "进程知识点431"
+    "slug": "进程知识点431",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0543",
@@ -11400,7 +11921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点432\n\n操作系统知识点：线程432",
-    "slug": "线程知识点432"
+    "slug": "线程知识点432",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0544",
@@ -11421,7 +11943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点433\n\n操作系统知识点：调度433",
-    "slug": "调度知识点433"
+    "slug": "调度知识点433",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0545",
@@ -11442,7 +11965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点434\n\n操作系统知识点：同步434",
-    "slug": "同步知识点434"
+    "slug": "同步知识点434",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0546",
@@ -11463,7 +11987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点435\n\n操作系统知识点：死锁435",
-    "slug": "死锁知识点435"
+    "slug": "死锁知识点435",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0547",
@@ -11484,7 +12009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点436\n\n操作系统知识点：内存436",
-    "slug": "内存知识点436"
+    "slug": "内存知识点436",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0548",
@@ -11505,7 +12031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点437\n\n操作系统知识点：文件437",
-    "slug": "文件知识点437"
+    "slug": "文件知识点437",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0549",
@@ -11526,7 +12053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点438\n\n操作系统知识点：I/O438",
-    "slug": "i/o知识点438"
+    "slug": "i-o知识点438",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0550",
@@ -11547,7 +12075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点439\n\n操作系统知识点：Linux439",
-    "slug": "linux知识点439"
+    "slug": "linux知识点439",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0551",
@@ -11568,7 +12097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点440\n\n操作系统知识点：综合440",
-    "slug": "综合知识点440"
+    "slug": "综合知识点440",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0552",
@@ -11589,7 +12119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点441\n\n操作系统知识点：进程441",
-    "slug": "进程知识点441"
+    "slug": "进程知识点441",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0553",
@@ -11610,7 +12141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点442\n\n操作系统知识点：线程442",
-    "slug": "线程知识点442"
+    "slug": "线程知识点442",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0554",
@@ -11631,7 +12163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点443\n\n操作系统知识点：调度443",
-    "slug": "调度知识点443"
+    "slug": "调度知识点443",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0555",
@@ -11652,7 +12185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点444\n\n操作系统知识点：同步444",
-    "slug": "同步知识点444"
+    "slug": "同步知识点444",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0556",
@@ -11673,7 +12207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点445\n\n操作系统知识点：死锁445",
-    "slug": "死锁知识点445"
+    "slug": "死锁知识点445",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0557",
@@ -11694,7 +12229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点446\n\n操作系统知识点：内存446",
-    "slug": "内存知识点446"
+    "slug": "内存知识点446",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0558",
@@ -11715,7 +12251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点447\n\n操作系统知识点：文件447",
-    "slug": "文件知识点447"
+    "slug": "文件知识点447",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0559",
@@ -11736,7 +12273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点448\n\n操作系统知识点：I/O448",
-    "slug": "i/o知识点448"
+    "slug": "i-o知识点448",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0560",
@@ -11757,7 +12295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点449\n\n操作系统知识点：Linux449",
-    "slug": "linux知识点449"
+    "slug": "linux知识点449",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0561",
@@ -11778,7 +12317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点450\n\n操作系统知识点：综合450",
-    "slug": "综合知识点450"
+    "slug": "综合知识点450",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0562",
@@ -11799,7 +12339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点451\n\n操作系统知识点：进程451",
-    "slug": "进程知识点451"
+    "slug": "进程知识点451",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0563",
@@ -11820,7 +12361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点452\n\n操作系统知识点：线程452",
-    "slug": "线程知识点452"
+    "slug": "线程知识点452",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0564",
@@ -11841,7 +12383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点453\n\n操作系统知识点：调度453",
-    "slug": "调度知识点453"
+    "slug": "调度知识点453",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0565",
@@ -11862,7 +12405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点454\n\n操作系统知识点：同步454",
-    "slug": "同步知识点454"
+    "slug": "同步知识点454",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0566",
@@ -11883,7 +12427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点455\n\n操作系统知识点：死锁455",
-    "slug": "死锁知识点455"
+    "slug": "死锁知识点455",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0567",
@@ -11904,7 +12449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点456\n\n操作系统知识点：内存456",
-    "slug": "内存知识点456"
+    "slug": "内存知识点456",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0568",
@@ -11925,7 +12471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点457\n\n操作系统知识点：文件457",
-    "slug": "文件知识点457"
+    "slug": "文件知识点457",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0569",
@@ -11946,7 +12493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点458\n\n操作系统知识点：I/O458",
-    "slug": "i/o知识点458"
+    "slug": "i-o知识点458",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0570",
@@ -11967,7 +12515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点459\n\n操作系统知识点：Linux459",
-    "slug": "linux知识点459"
+    "slug": "linux知识点459",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0571",
@@ -11988,7 +12537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点460\n\n操作系统知识点：综合460",
-    "slug": "综合知识点460"
+    "slug": "综合知识点460",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0572",
@@ -12009,7 +12559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点461\n\n操作系统知识点：进程461",
-    "slug": "进程知识点461"
+    "slug": "进程知识点461",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0573",
@@ -12030,7 +12581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点462\n\n操作系统知识点：线程462",
-    "slug": "线程知识点462"
+    "slug": "线程知识点462",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0574",
@@ -12051,7 +12603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点463\n\n操作系统知识点：调度463",
-    "slug": "调度知识点463"
+    "slug": "调度知识点463",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0575",
@@ -12072,7 +12625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点464\n\n操作系统知识点：同步464",
-    "slug": "同步知识点464"
+    "slug": "同步知识点464",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0576",
@@ -12093,7 +12647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点465\n\n操作系统知识点：死锁465",
-    "slug": "死锁知识点465"
+    "slug": "死锁知识点465",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0577",
@@ -12114,7 +12669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点466\n\n操作系统知识点：内存466",
-    "slug": "内存知识点466"
+    "slug": "内存知识点466",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0578",
@@ -12135,7 +12691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点467\n\n操作系统知识点：文件467",
-    "slug": "文件知识点467"
+    "slug": "文件知识点467",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0579",
@@ -12156,7 +12713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点468\n\n操作系统知识点：I/O468",
-    "slug": "i/o知识点468"
+    "slug": "i-o知识点468",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0580",
@@ -12177,7 +12735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点469\n\n操作系统知识点：Linux469",
-    "slug": "linux知识点469"
+    "slug": "linux知识点469",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0581",
@@ -12198,7 +12757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点470\n\n操作系统知识点：综合470",
-    "slug": "综合知识点470"
+    "slug": "综合知识点470",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0582",
@@ -12219,7 +12779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点471\n\n操作系统知识点：进程471",
-    "slug": "进程知识点471"
+    "slug": "进程知识点471",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0583",
@@ -12240,7 +12801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点472\n\n操作系统知识点：线程472",
-    "slug": "线程知识点472"
+    "slug": "线程知识点472",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0584",
@@ -12261,7 +12823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点473\n\n操作系统知识点：调度473",
-    "slug": "调度知识点473"
+    "slug": "调度知识点473",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0585",
@@ -12282,7 +12845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点474\n\n操作系统知识点：同步474",
-    "slug": "同步知识点474"
+    "slug": "同步知识点474",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0586",
@@ -12303,7 +12867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点475\n\n操作系统知识点：死锁475",
-    "slug": "死锁知识点475"
+    "slug": "死锁知识点475",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0587",
@@ -12324,7 +12889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点476\n\n操作系统知识点：内存476",
-    "slug": "内存知识点476"
+    "slug": "内存知识点476",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0588",
@@ -12345,7 +12911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点477\n\n操作系统知识点：文件477",
-    "slug": "文件知识点477"
+    "slug": "文件知识点477",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0589",
@@ -12366,7 +12933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点478\n\n操作系统知识点：I/O478",
-    "slug": "i/o知识点478"
+    "slug": "i-o知识点478",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0590",
@@ -12387,7 +12955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点479\n\n操作系统知识点：Linux479",
-    "slug": "linux知识点479"
+    "slug": "linux知识点479",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0591",
@@ -12408,7 +12977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点480\n\n操作系统知识点：综合480",
-    "slug": "综合知识点480"
+    "slug": "综合知识点480",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0592",
@@ -12429,7 +12999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点481\n\n操作系统知识点：进程481",
-    "slug": "进程知识点481"
+    "slug": "进程知识点481",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0593",
@@ -12450,7 +13021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点482\n\n操作系统知识点：线程482",
-    "slug": "线程知识点482"
+    "slug": "线程知识点482",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0594",
@@ -12471,7 +13043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点483\n\n操作系统知识点：调度483",
-    "slug": "调度知识点483"
+    "slug": "调度知识点483",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0595",
@@ -12492,7 +13065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点484\n\n操作系统知识点：同步484",
-    "slug": "同步知识点484"
+    "slug": "同步知识点484",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0596",
@@ -12513,7 +13087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点485\n\n操作系统知识点：死锁485",
-    "slug": "死锁知识点485"
+    "slug": "死锁知识点485",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0597",
@@ -12534,7 +13109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点486\n\n操作系统知识点：内存486",
-    "slug": "内存知识点486"
+    "slug": "内存知识点486",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0598",
@@ -12555,7 +13131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点487\n\n操作系统知识点：文件487",
-    "slug": "文件知识点487"
+    "slug": "文件知识点487",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0599",
@@ -12576,7 +13153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点488\n\n操作系统知识点：I/O488",
-    "slug": "i/o知识点488"
+    "slug": "i-o知识点488",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0600",
@@ -12597,7 +13175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点489\n\n操作系统知识点：Linux489",
-    "slug": "linux知识点489"
+    "slug": "linux知识点489",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0601",
@@ -12618,7 +13197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点490\n\n操作系统知识点：综合490",
-    "slug": "综合知识点490"
+    "slug": "综合知识点490",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0602",
@@ -12639,7 +13219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点491\n\n操作系统知识点：进程491",
-    "slug": "进程知识点491"
+    "slug": "进程知识点491",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0603",
@@ -12660,7 +13241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点492\n\n操作系统知识点：线程492",
-    "slug": "线程知识点492"
+    "slug": "线程知识点492",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0604",
@@ -12681,7 +13263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点493\n\n操作系统知识点：调度493",
-    "slug": "调度知识点493"
+    "slug": "调度知识点493",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0605",
@@ -12702,7 +13285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点494\n\n操作系统知识点：同步494",
-    "slug": "同步知识点494"
+    "slug": "同步知识点494",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0606",
@@ -12723,7 +13307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点495\n\n操作系统知识点：死锁495",
-    "slug": "死锁知识点495"
+    "slug": "死锁知识点495",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0607",
@@ -12744,7 +13329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点496\n\n操作系统知识点：内存496",
-    "slug": "内存知识点496"
+    "slug": "内存知识点496",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0608",
@@ -12765,7 +13351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点497\n\n操作系统知识点：文件497",
-    "slug": "文件知识点497"
+    "slug": "文件知识点497",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0609",
@@ -12786,7 +13373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点498\n\n操作系统知识点：I/O498",
-    "slug": "i/o知识点498"
+    "slug": "i-o知识点498",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0610",
@@ -12807,7 +13395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点499\n\n操作系统知识点：Linux499",
-    "slug": "linux知识点499"
+    "slug": "linux知识点499",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0611",
@@ -12828,7 +13417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点500\n\n操作系统知识点：综合500",
-    "slug": "综合知识点500"
+    "slug": "综合知识点500",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0612",
@@ -12849,7 +13439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点501\n\n操作系统知识点：进程501",
-    "slug": "进程知识点501"
+    "slug": "进程知识点501",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0613",
@@ -12870,7 +13461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点502\n\n操作系统知识点：线程502",
-    "slug": "线程知识点502"
+    "slug": "线程知识点502",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0614",
@@ -12891,7 +13483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点503\n\n操作系统知识点：调度503",
-    "slug": "调度知识点503"
+    "slug": "调度知识点503",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0615",
@@ -12912,7 +13505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点504\n\n操作系统知识点：同步504",
-    "slug": "同步知识点504"
+    "slug": "同步知识点504",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0616",
@@ -12933,7 +13527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点505\n\n操作系统知识点：死锁505",
-    "slug": "死锁知识点505"
+    "slug": "死锁知识点505",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0617",
@@ -12954,7 +13549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点506\n\n操作系统知识点：内存506",
-    "slug": "内存知识点506"
+    "slug": "内存知识点506",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0618",
@@ -12975,7 +13571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点507\n\n操作系统知识点：文件507",
-    "slug": "文件知识点507"
+    "slug": "文件知识点507",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0619",
@@ -12996,7 +13593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点508\n\n操作系统知识点：I/O508",
-    "slug": "i/o知识点508"
+    "slug": "i-o知识点508",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0620",
@@ -13017,7 +13615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点509\n\n操作系统知识点：Linux509",
-    "slug": "linux知识点509"
+    "slug": "linux知识点509",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0621",
@@ -13038,7 +13637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点510\n\n操作系统知识点：综合510",
-    "slug": "综合知识点510"
+    "slug": "综合知识点510",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0622",
@@ -13059,7 +13659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点511\n\n操作系统知识点：进程511",
-    "slug": "进程知识点511"
+    "slug": "进程知识点511",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0623",
@@ -13080,7 +13681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点512\n\n操作系统知识点：线程512",
-    "slug": "线程知识点512"
+    "slug": "线程知识点512",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0624",
@@ -13101,7 +13703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点513\n\n操作系统知识点：调度513",
-    "slug": "调度知识点513"
+    "slug": "调度知识点513",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0625",
@@ -13122,7 +13725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点514\n\n操作系统知识点：同步514",
-    "slug": "同步知识点514"
+    "slug": "同步知识点514",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0626",
@@ -13143,7 +13747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点515\n\n操作系统知识点：死锁515",
-    "slug": "死锁知识点515"
+    "slug": "死锁知识点515",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0627",
@@ -13164,7 +13769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点516\n\n操作系统知识点：内存516",
-    "slug": "内存知识点516"
+    "slug": "内存知识点516",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0628",
@@ -13185,7 +13791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点517\n\n操作系统知识点：文件517",
-    "slug": "文件知识点517"
+    "slug": "文件知识点517",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0629",
@@ -13206,7 +13813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点518\n\n操作系统知识点：I/O518",
-    "slug": "i/o知识点518"
+    "slug": "i-o知识点518",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0630",
@@ -13227,7 +13835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点519\n\n操作系统知识点：Linux519",
-    "slug": "linux知识点519"
+    "slug": "linux知识点519",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0631",
@@ -13248,7 +13857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点520\n\n操作系统知识点：综合520",
-    "slug": "综合知识点520"
+    "slug": "综合知识点520",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0632",
@@ -13269,7 +13879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点521\n\n操作系统知识点：进程521",
-    "slug": "进程知识点521"
+    "slug": "进程知识点521",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0633",
@@ -13290,7 +13901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点522\n\n操作系统知识点：线程522",
-    "slug": "线程知识点522"
+    "slug": "线程知识点522",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0634",
@@ -13311,7 +13923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点523\n\n操作系统知识点：调度523",
-    "slug": "调度知识点523"
+    "slug": "调度知识点523",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0635",
@@ -13332,7 +13945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点524\n\n操作系统知识点：同步524",
-    "slug": "同步知识点524"
+    "slug": "同步知识点524",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0636",
@@ -13353,7 +13967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点525\n\n操作系统知识点：死锁525",
-    "slug": "死锁知识点525"
+    "slug": "死锁知识点525",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0637",
@@ -13374,7 +13989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点526\n\n操作系统知识点：内存526",
-    "slug": "内存知识点526"
+    "slug": "内存知识点526",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0638",
@@ -13395,7 +14011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点527\n\n操作系统知识点：文件527",
-    "slug": "文件知识点527"
+    "slug": "文件知识点527",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0639",
@@ -13416,7 +14033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点528\n\n操作系统知识点：I/O528",
-    "slug": "i/o知识点528"
+    "slug": "i-o知识点528",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0640",
@@ -13437,7 +14055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点529\n\n操作系统知识点：Linux529",
-    "slug": "linux知识点529"
+    "slug": "linux知识点529",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0641",
@@ -13458,7 +14077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点530\n\n操作系统知识点：综合530",
-    "slug": "综合知识点530"
+    "slug": "综合知识点530",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0642",
@@ -13479,7 +14099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点531\n\n操作系统知识点：进程531",
-    "slug": "进程知识点531"
+    "slug": "进程知识点531",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0643",
@@ -13500,7 +14121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点532\n\n操作系统知识点：线程532",
-    "slug": "线程知识点532"
+    "slug": "线程知识点532",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0644",
@@ -13521,7 +14143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点533\n\n操作系统知识点：调度533",
-    "slug": "调度知识点533"
+    "slug": "调度知识点533",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0645",
@@ -13542,7 +14165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点534\n\n操作系统知识点：同步534",
-    "slug": "同步知识点534"
+    "slug": "同步知识点534",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0646",
@@ -13563,7 +14187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点535\n\n操作系统知识点：死锁535",
-    "slug": "死锁知识点535"
+    "slug": "死锁知识点535",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0647",
@@ -13584,7 +14209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点536\n\n操作系统知识点：内存536",
-    "slug": "内存知识点536"
+    "slug": "内存知识点536",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0648",
@@ -13605,7 +14231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点537\n\n操作系统知识点：文件537",
-    "slug": "文件知识点537"
+    "slug": "文件知识点537",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0649",
@@ -13626,7 +14253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点538\n\n操作系统知识点：I/O538",
-    "slug": "i/o知识点538"
+    "slug": "i-o知识点538",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0650",
@@ -13647,7 +14275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点539\n\n操作系统知识点：Linux539",
-    "slug": "linux知识点539"
+    "slug": "linux知识点539",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0651",
@@ -13668,7 +14297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点540\n\n操作系统知识点：综合540",
-    "slug": "综合知识点540"
+    "slug": "综合知识点540",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0652",
@@ -13689,7 +14319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点541\n\n操作系统知识点：进程541",
-    "slug": "进程知识点541"
+    "slug": "进程知识点541",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0653",
@@ -13710,7 +14341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点542\n\n操作系统知识点：线程542",
-    "slug": "线程知识点542"
+    "slug": "线程知识点542",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0654",
@@ -13731,7 +14363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点543\n\n操作系统知识点：调度543",
-    "slug": "调度知识点543"
+    "slug": "调度知识点543",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0655",
@@ -13752,7 +14385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点544\n\n操作系统知识点：同步544",
-    "slug": "同步知识点544"
+    "slug": "同步知识点544",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0656",
@@ -13773,7 +14407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点545\n\n操作系统知识点：死锁545",
-    "slug": "死锁知识点545"
+    "slug": "死锁知识点545",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0657",
@@ -13794,7 +14429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点546\n\n操作系统知识点：内存546",
-    "slug": "内存知识点546"
+    "slug": "内存知识点546",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0658",
@@ -13815,7 +14451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点547\n\n操作系统知识点：文件547",
-    "slug": "文件知识点547"
+    "slug": "文件知识点547",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0659",
@@ -13836,7 +14473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点548\n\n操作系统知识点：I/O548",
-    "slug": "i/o知识点548"
+    "slug": "i-o知识点548",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0660",
@@ -13857,7 +14495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点549\n\n操作系统知识点：Linux549",
-    "slug": "linux知识点549"
+    "slug": "linux知识点549",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0661",
@@ -13878,7 +14517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点550\n\n操作系统知识点：综合550",
-    "slug": "综合知识点550"
+    "slug": "综合知识点550",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0662",
@@ -13899,7 +14539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点551\n\n操作系统知识点：进程551",
-    "slug": "进程知识点551"
+    "slug": "进程知识点551",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0663",
@@ -13920,7 +14561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点552\n\n操作系统知识点：线程552",
-    "slug": "线程知识点552"
+    "slug": "线程知识点552",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0664",
@@ -13941,7 +14583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点553\n\n操作系统知识点：调度553",
-    "slug": "调度知识点553"
+    "slug": "调度知识点553",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0665",
@@ -13962,7 +14605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点554\n\n操作系统知识点：同步554",
-    "slug": "同步知识点554"
+    "slug": "同步知识点554",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0666",
@@ -13983,7 +14627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点555\n\n操作系统知识点：死锁555",
-    "slug": "死锁知识点555"
+    "slug": "死锁知识点555",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0667",
@@ -14004,7 +14649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点556\n\n操作系统知识点：内存556",
-    "slug": "内存知识点556"
+    "slug": "内存知识点556",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0668",
@@ -14025,7 +14671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点557\n\n操作系统知识点：文件557",
-    "slug": "文件知识点557"
+    "slug": "文件知识点557",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0669",
@@ -14046,7 +14693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点558\n\n操作系统知识点：I/O558",
-    "slug": "i/o知识点558"
+    "slug": "i-o知识点558",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0670",
@@ -14067,7 +14715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点559\n\n操作系统知识点：Linux559",
-    "slug": "linux知识点559"
+    "slug": "linux知识点559",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0671",
@@ -14088,7 +14737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点560\n\n操作系统知识点：综合560",
-    "slug": "综合知识点560"
+    "slug": "综合知识点560",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0672",
@@ -14109,7 +14759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点561\n\n操作系统知识点：进程561",
-    "slug": "进程知识点561"
+    "slug": "进程知识点561",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0673",
@@ -14130,7 +14781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点562\n\n操作系统知识点：线程562",
-    "slug": "线程知识点562"
+    "slug": "线程知识点562",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0674",
@@ -14151,7 +14803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点563\n\n操作系统知识点：调度563",
-    "slug": "调度知识点563"
+    "slug": "调度知识点563",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0675",
@@ -14172,7 +14825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点564\n\n操作系统知识点：同步564",
-    "slug": "同步知识点564"
+    "slug": "同步知识点564",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0676",
@@ -14193,7 +14847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点565\n\n操作系统知识点：死锁565",
-    "slug": "死锁知识点565"
+    "slug": "死锁知识点565",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0677",
@@ -14214,7 +14869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点566\n\n操作系统知识点：内存566",
-    "slug": "内存知识点566"
+    "slug": "内存知识点566",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0678",
@@ -14235,7 +14891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点567\n\n操作系统知识点：文件567",
-    "slug": "文件知识点567"
+    "slug": "文件知识点567",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0679",
@@ -14256,7 +14913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点568\n\n操作系统知识点：I/O568",
-    "slug": "i/o知识点568"
+    "slug": "i-o知识点568",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0680",
@@ -14277,7 +14935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点569\n\n操作系统知识点：Linux569",
-    "slug": "linux知识点569"
+    "slug": "linux知识点569",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0681",
@@ -14298,7 +14957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点570\n\n操作系统知识点：综合570",
-    "slug": "综合知识点570"
+    "slug": "综合知识点570",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0682",
@@ -14319,7 +14979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点571\n\n操作系统知识点：进程571",
-    "slug": "进程知识点571"
+    "slug": "进程知识点571",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0683",
@@ -14340,7 +15001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点572\n\n操作系统知识点：线程572",
-    "slug": "线程知识点572"
+    "slug": "线程知识点572",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0684",
@@ -14361,7 +15023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点573\n\n操作系统知识点：调度573",
-    "slug": "调度知识点573"
+    "slug": "调度知识点573",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0685",
@@ -14382,7 +15045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点574\n\n操作系统知识点：同步574",
-    "slug": "同步知识点574"
+    "slug": "同步知识点574",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0686",
@@ -14403,7 +15067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点575\n\n操作系统知识点：死锁575",
-    "slug": "死锁知识点575"
+    "slug": "死锁知识点575",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0687",
@@ -14424,7 +15089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点576\n\n操作系统知识点：内存576",
-    "slug": "内存知识点576"
+    "slug": "内存知识点576",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0688",
@@ -14445,7 +15111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点577\n\n操作系统知识点：文件577",
-    "slug": "文件知识点577"
+    "slug": "文件知识点577",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0689",
@@ -14466,7 +15133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点578\n\n操作系统知识点：I/O578",
-    "slug": "i/o知识点578"
+    "slug": "i-o知识点578",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0690",
@@ -14487,7 +15155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点579\n\n操作系统知识点：Linux579",
-    "slug": "linux知识点579"
+    "slug": "linux知识点579",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0691",
@@ -14508,7 +15177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点580\n\n操作系统知识点：综合580",
-    "slug": "综合知识点580"
+    "slug": "综合知识点580",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0692",
@@ -14529,7 +15199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点581\n\n操作系统知识点：进程581",
-    "slug": "进程知识点581"
+    "slug": "进程知识点581",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0693",
@@ -14550,7 +15221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点582\n\n操作系统知识点：线程582",
-    "slug": "线程知识点582"
+    "slug": "线程知识点582",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0694",
@@ -14571,7 +15243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点583\n\n操作系统知识点：调度583",
-    "slug": "调度知识点583"
+    "slug": "调度知识点583",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0695",
@@ -14592,7 +15265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点584\n\n操作系统知识点：同步584",
-    "slug": "同步知识点584"
+    "slug": "同步知识点584",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0696",
@@ -14613,7 +15287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点585\n\n操作系统知识点：死锁585",
-    "slug": "死锁知识点585"
+    "slug": "死锁知识点585",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0697",
@@ -14634,7 +15309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点586\n\n操作系统知识点：内存586",
-    "slug": "内存知识点586"
+    "slug": "内存知识点586",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0698",
@@ -14655,7 +15331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点587\n\n操作系统知识点：文件587",
-    "slug": "文件知识点587"
+    "slug": "文件知识点587",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0699",
@@ -14676,7 +15353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点588\n\n操作系统知识点：I/O588",
-    "slug": "i/o知识点588"
+    "slug": "i-o知识点588",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0700",
@@ -14697,7 +15375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点589\n\n操作系统知识点：Linux589",
-    "slug": "linux知识点589"
+    "slug": "linux知识点589",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0701",
@@ -14718,7 +15397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点590\n\n操作系统知识点：综合590",
-    "slug": "综合知识点590"
+    "slug": "综合知识点590",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0702",
@@ -14739,7 +15419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程知识点591\n\n操作系统知识点：进程591",
-    "slug": "进程知识点591"
+    "slug": "进程知识点591",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0703",
@@ -14760,7 +15441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程知识点592\n\n操作系统知识点：线程592",
-    "slug": "线程知识点592"
+    "slug": "线程知识点592",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0704",
@@ -14781,7 +15463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调度知识点593\n\n操作系统知识点：调度593",
-    "slug": "调度知识点593"
+    "slug": "调度知识点593",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0705",
@@ -14802,7 +15485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 同步知识点594\n\n操作系统知识点：同步594",
-    "slug": "同步知识点594"
+    "slug": "同步知识点594",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0706",
@@ -14823,7 +15507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 死锁知识点595\n\n操作系统知识点：死锁595",
-    "slug": "死锁知识点595"
+    "slug": "死锁知识点595",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0707",
@@ -14844,7 +15529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点596\n\n操作系统知识点：内存596",
-    "slug": "内存知识点596"
+    "slug": "内存知识点596",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0708",
@@ -14865,7 +15551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点597\n\n操作系统知识点：文件597",
-    "slug": "文件知识点597"
+    "slug": "文件知识点597",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0709",
@@ -14886,7 +15573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# I/O知识点598\n\n操作系统知识点：I/O598",
-    "slug": "i/o知识点598"
+    "slug": "i-o知识点598",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0710",
@@ -14907,7 +15595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Linux知识点599\n\n操作系统知识点：Linux599",
-    "slug": "linux知识点599"
+    "slug": "linux知识点599",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0711",
@@ -14928,7 +15617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 综合知识点600\n\n操作系统知识点：综合600",
-    "slug": "综合知识点600"
+    "slug": "综合知识点600",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0712",
@@ -14949,7 +15639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 时间测量\n\n操作系统概念：时间测量",
-    "slug": "时间测量"
+    "slug": "时间测量",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0713",
@@ -14970,7 +15661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 性能监控\n\n操作系统概念：性能监控",
-    "slug": "性能监控"
+    "slug": "性能监控",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0714",
@@ -14991,7 +15683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 资源利用率\n\n操作系统概念：资源利用率",
-    "slug": "资源利用率"
+    "slug": "资源利用率",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0715",
@@ -15012,7 +15705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 瓶颈分析\n\n操作系统概念：瓶颈分析",
-    "slug": "瓶颈分析"
+    "slug": "瓶颈分析",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0716",
@@ -15033,7 +15727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 系统调优\n\n操作系统概念：系统调优",
-    "slug": "系统调优"
+    "slug": "系统调优",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0717",
@@ -15054,7 +15749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 负载均衡\n\n操作系统概念：负载均衡",
-    "slug": "负载均衡"
+    "slug": "负载均衡",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0718",
@@ -15075,7 +15771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 缓存策略\n\n操作系统概念：缓存策略",
-    "slug": "缓存策略"
+    "slug": "缓存策略",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0719",
@@ -15096,12 +15793,13 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预读策略\n\n操作系统概念：预读策略",
-    "slug": "预读策略"
+    "slug": "预读策略",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0720",
     "name": "回写策略",
-    "description": "操作系统概念：回写策略",
+    "description": "写回缓存允许写操作先更新缓存并标记脏页，稍后再写入后备存储。因此一次普通写调用返回与数据已持久化是两个不同的事件。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15112,11 +15810,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "回写策略",
-    "summary": "操作系统概念：回写策略",
+    "summary": "写回缓存允许写操作先更新缓存并标记脏页，稍后再写入后备存储。因此一次普通写调用返回与数据已持久化是两个不同的事件。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 回写策略\n\n操作系统概念：回写策略",
+    "contentMarkdown": "写回缓存允许写操作先更新缓存并标记脏页，稍后再写入后备存储。因此一次普通写调用返回与数据已持久化是两个不同的事件。",
     "slug": "回写策略"
   },
   {
@@ -15138,12 +15836,13 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 延迟分配\n\n操作系统概念：延迟分配",
-    "slug": "延迟分配"
+    "slug": "延迟分配",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0722",
     "name": "零拷贝",
-    "description": "操作系统概念：零拷贝",
+    "description": "传输文件时，可以让内核直接把页缓存中的数据交给网络发送路径，省去在应用缓冲区中转的一次或多次复制。具体复制次数取决于内核与设备。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15154,17 +15853,17 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "零拷贝",
-    "summary": "操作系统概念：零拷贝",
+    "summary": "传输文件时，可以让内核直接把页缓存中的数据交给网络发送路径，省去在应用缓冲区中转的一次或多次复制。具体复制次数取决于内核与设备。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 零拷贝\n\n操作系统概念：零拷贝",
+    "contentMarkdown": "传输文件时，可以让内核直接把页缓存中的数据交给网络发送路径，省去在应用缓冲区中转的一次或多次复制。具体复制次数取决于内核与设备。",
     "slug": "零拷贝"
   },
   {
     "id": "os-kp-0723",
     "name": "内存映射",
-    "description": "操作系统概念：内存映射",
+    "description": "进程可以把文件的一段映射到虚拟地址空间，通过访问地址读写文件内容。首次访问可能触发缺页，私有映射上的改写则不会更新原文件。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15175,17 +15874,17 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "内存映射",
-    "summary": "操作系统概念：内存映射",
+    "summary": "进程可以把文件的一段映射到虚拟地址空间，通过访问地址读写文件内容。首次访问可能触发缺页，私有映射上的改写则不会更新原文件。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 内存映射\n\n操作系统概念：内存映射",
+    "contentMarkdown": "进程可以把文件的一段映射到虚拟地址空间，通过访问地址读写文件内容。首次访问可能触发缺页，私有映射上的改写则不会更新原文件。",
     "slug": "内存映射"
   },
   {
     "id": "os-kp-0724",
     "name": "大页",
-    "description": "操作系统概念：大页",
+    "description": "使用比基础页更大的内存页可以让同样数量的 TLB 条目覆盖更多内存。代价包括更高的内存分配约束，以及小对象占用大页时的内部碎片。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15196,11 +15895,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "大页",
-    "summary": "操作系统概念：大页",
+    "summary": "使用比基础页更大的内存页可以让同样数量的 TLB 条目覆盖更多内存。代价包括更高的内存分配约束，以及小对象占用大页时的内部碎片。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 大页\n\n操作系统概念：大页",
+    "contentMarkdown": "使用比基础页更大的内存页可以让同样数量的 TLB 条目覆盖更多内存。代价包括更高的内存分配约束，以及小对象占用大页时的内部碎片。",
     "slug": "大页"
   },
   {
@@ -15222,7 +15921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 透明大页\n\n操作系统概念：透明大页",
-    "slug": "透明大页"
+    "slug": "透明大页",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0726",
@@ -15243,33 +15943,38 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存压缩\n\n操作系统概念：内存压缩",
-    "slug": "内存压缩"
+    "slug": "内存压缩",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0727",
     "name": "写时复制",
-    "description": "操作系统概念：写时复制",
+    "description": "采用写时复制（Copy-on-Write）后，fork 创建子进程时并不立即复制父进程的物理内存页，只有任一方写入时才复制被写的页。",
     "category": "操作系统",
     "tags": [
       "操作系统"
     ],
     "difficulty": "hard",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-operating-system-q-21"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "写时复制",
-    "summary": "操作系统概念：写时复制",
-    "relatedQuestions": [],
+    "summary": "采用写时复制（Copy-on-Write）后，fork 创建子进程时并不立即复制父进程的物理内存页，只有任一方写入时才复制被写的页。",
+    "relatedQuestions": [
+      "mod-operating-system-q-21"
+    ],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 写时复制\n\n操作系统概念：写时复制",
+    "contentMarkdown": "### 例题\n\n采用写时复制（Copy-on-Write）后，fork 创建子进程时并不立即复制父进程的物理内存页，只有任一方写入时才复制被写的页。\n\n参考答案：正确\n\n正确。COW 让父子进程共享物理页并标记为只读，任一方写入触发保护异常，内核此时才复制该页并恢复可写，大幅降低 fork 的开销，尤其配合 exec 使用时。",
     "slug": "写时复制"
   },
   {
     "id": "os-kp-0728",
     "name": "页缓存",
-    "description": "操作系统概念：页缓存",
+    "description": "操作系统会在内存中保留文件数据页。再次读取命中的文件块可直接从内存获取，同时脏页需要在适当时机写回存储。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15280,11 +15985,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "页缓存",
-    "summary": "操作系统概念：页缓存",
+    "summary": "操作系统会在内存中保留文件数据页。再次读取命中的文件块可直接从内存获取，同时脏页需要在适当时机写回存储。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 页缓存\n\n操作系统概念：页缓存",
+    "contentMarkdown": "操作系统会在内存中保留文件数据页。再次读取命中的文件块可直接从内存获取，同时脏页需要在适当时机写回存储。",
     "slug": "页缓存"
   },
   {
@@ -15306,7 +16011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 索引节点缓存\n\n操作系统概念：索引节点缓存",
-    "slug": "索引节点缓存"
+    "slug": "索引节点缓存",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0730",
@@ -15327,12 +16033,13 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 目录缓存\n\n操作系统概念：目录缓存",
-    "slug": "目录缓存"
+    "slug": "目录缓存",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0731",
     "name": "文件描述符",
-    "description": "操作系统概念：文件描述符",
+    "description": "在 POSIX 系统中，打开文件或套接字通常会得到一个进程内的非负整数，用于后续读写。关闭某个描述符后，它的号码可以被重新分配。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15343,11 +16050,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "文件描述符",
-    "summary": "操作系统概念：文件描述符",
+    "summary": "在 POSIX 系统中，打开文件或套接字通常会得到一个进程内的非负整数，用于后续读写。关闭某个描述符后，它的号码可以被重新分配。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 文件描述符\n\n操作系统概念：文件描述符",
+    "contentMarkdown": "在 POSIX 系统中，打开文件或套接字通常会得到一个进程内的非负整数，用于后续读写。关闭某个描述符后，它的号码可以被重新分配。",
     "slug": "文件描述符"
   },
   {
@@ -15369,7 +16076,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 系统限制\n\n操作系统概念：系统限制",
-    "slug": "系统限制"
+    "slug": "系统限制",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0733",
@@ -15390,12 +16098,13 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 用户限制\n\n操作系统概念：用户限制",
-    "slug": "用户限制"
+    "slug": "用户限制",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0734",
     "name": "资源限制",
-    "description": "操作系统概念：资源限制",
+    "description": "操作系统可限制进程占用的资源，例如同时打开的文件描述符数量。已打开的个数达到限制时，新的打开请求可能失败，应及时关闭不再使用的描述符。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -15406,11 +16115,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "资源限制",
-    "summary": "操作系统概念：资源限制",
+    "summary": "操作系统可限制进程占用的资源，例如同时打开的文件描述符数量。已打开的个数达到限制时，新的打开请求可能失败，应及时关闭不再使用的描述符。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 资源限制\n\n操作系统概念：资源限制",
+    "contentMarkdown": "操作系统可限制进程占用的资源，例如同时打开的文件描述符数量。已打开的个数达到限制时，新的打开请求可能失败，应及时关闭不再使用的描述符。",
     "slug": "资源限制"
   },
   {
@@ -15432,7 +16141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程限制\n\n操作系统概念：进程限制",
-    "slug": "进程限制"
+    "slug": "进程限制",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0736",
@@ -15453,7 +16163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件系统限制\n\n操作系统概念：文件系统限制",
-    "slug": "文件系统限制"
+    "slug": "文件系统限制",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0737",
@@ -15474,7 +16185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核参数\n\n操作系统概念：内核参数",
-    "slug": "内核参数"
+    "slug": "内核参数",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0738",
@@ -15495,7 +16207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# sysctl\n\n操作系统概念：sysctl",
-    "slug": "sysctl"
+    "slug": "sysctl",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0739",
@@ -15516,7 +16229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# proc文件系统\n\n操作系统概念：proc文件系统",
-    "slug": "proc文件系统"
+    "slug": "proc文件系统",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0740",
@@ -15537,7 +16251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# sysfs\n\n操作系统概念：sysfs",
-    "slug": "sysfs"
+    "slug": "sysfs",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0741",
@@ -15558,7 +16273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# debugfs\n\n操作系统概念：debugfs",
-    "slug": "debugfs"
+    "slug": "debugfs",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0742",
@@ -15579,7 +16295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# cgroup层次\n\n操作系统概念：cgroup层次",
-    "slug": "cgroup层次"
+    "slug": "cgroup层次",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0743",
@@ -15600,7 +16317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 命名空间类型\n\n操作系统概念：命名空间类型",
-    "slug": "命名空间类型"
+    "slug": "命名空间类型",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0744",
@@ -15621,7 +16339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# mount命名空间\n\n操作系统概念：mount命名空间",
-    "slug": "mount命名空间"
+    "slug": "mount命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0745",
@@ -15642,7 +16361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# pid命名空间\n\n操作系统概念：pid命名空间",
-    "slug": "pid命名空间"
+    "slug": "pid命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0746",
@@ -15663,7 +16383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 网络命名空间\n\n操作系统概念：网络命名空间",
-    "slug": "网络命名空间"
+    "slug": "网络命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0747",
@@ -15684,7 +16405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# uts命名空间\n\n操作系统概念：uts命名空间",
-    "slug": "uts命名空间"
+    "slug": "uts命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0748",
@@ -15705,7 +16427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# ipc命名空间\n\n操作系统概念：ipc命名空间",
-    "slug": "ipc命名空间"
+    "slug": "ipc命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0749",
@@ -15726,7 +16449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 用户命名空间\n\n操作系统概念：用户命名空间",
-    "slug": "用户命名空间"
+    "slug": "用户命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0750",
@@ -15747,7 +16471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# cgroup命名空间\n\n操作系统概念：cgroup命名空间",
-    "slug": "cgroup命名空间"
+    "slug": "cgroup命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0751",
@@ -15768,7 +16493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 时间命名空间\n\n操作系统概念：时间命名空间",
-    "slug": "时间命名空间"
+    "slug": "时间命名空间",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0752",
@@ -15789,7 +16515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 安全计算seccomp\n\n操作系统概念：安全计算seccomp",
-    "slug": "安全计算seccomp"
+    "slug": "安全计算seccomp",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0753",
@@ -15810,7 +16537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 能力Capabilities\n\n操作系统概念：能力Capabilities",
-    "slug": "能力capabilities"
+    "slug": "能力capabilities",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0754",
@@ -15831,7 +16559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 安全策略\n\n操作系统概念：安全策略",
-    "slug": "安全策略"
+    "slug": "安全策略",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0755",
@@ -15852,7 +16581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# LSM模块\n\n操作系统概念：LSM模块",
-    "slug": "lsm模块"
+    "slug": "lsm模块",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0756",
@@ -15873,7 +16603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SELinux策略\n\n操作系统概念：SELinux策略",
-    "slug": "selinux策略"
+    "slug": "selinux策略",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0757",
@@ -15894,7 +16625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# AppArmor配置\n\n操作系统概念：AppArmor配置",
-    "slug": "apparmor配置"
+    "slug": "apparmor配置",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0758",
@@ -15915,7 +16647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 审计系统\n\n操作系统概念：审计系统",
-    "slug": "审计系统"
+    "slug": "审计系统",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0759",
@@ -15936,7 +16669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 日志管理\n\n操作系统概念：日志管理",
-    "slug": "日志管理"
+    "slug": "日志管理",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0760",
@@ -15957,7 +16691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# systemd-journald\n\n操作系统概念：systemd-journald",
-    "slug": "systemd-journald"
+    "slug": "systemd-journald",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0761",
@@ -15978,7 +16713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# syslog\n\n操作系统概念：syslog",
-    "slug": "syslog"
+    "slug": "syslog",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0762",
@@ -15999,7 +16735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# klog\n\n操作系统概念：klog",
-    "slug": "klog"
+    "slug": "klog",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0763",
@@ -16020,7 +16757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核日志\n\n操作系统概念：内核日志",
-    "slug": "内核日志"
+    "slug": "内核日志",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0764",
@@ -16041,7 +16779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 用户日志\n\n操作系统概念：用户日志",
-    "slug": "用户日志"
+    "slug": "用户日志",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0765",
@@ -16062,7 +16801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 系统日志\n\n操作系统概念：系统日志",
-    "slug": "系统日志"
+    "slug": "系统日志",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0766",
@@ -16083,7 +16823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 日志轮转\n\n操作系统概念：日志轮转",
-    "slug": "日志轮转"
+    "slug": "日志轮转",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0767",
@@ -16104,7 +16845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核模块管理\n\n操作系统概念：内核模块管理",
-    "slug": "内核模块管理"
+    "slug": "内核模块管理",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0768",
@@ -16125,7 +16867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# lsmod\n\n操作系统概念：lsmod",
-    "slug": "lsmod"
+    "slug": "lsmod",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0769",
@@ -16146,7 +16889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# insmod\n\n操作系统概念：insmod",
-    "slug": "insmod"
+    "slug": "insmod",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0770",
@@ -16167,7 +16911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# rmmod\n\n操作系统概念：rmmod",
-    "slug": "rmmod"
+    "slug": "rmmod",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0771",
@@ -16188,7 +16933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# modprobe\n\n操作系统概念：modprobe",
-    "slug": "modprobe"
+    "slug": "modprobe",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0772",
@@ -16209,7 +16955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核编译\n\n操作系统概念：内核编译",
-    "slug": "内核编译"
+    "slug": "内核编译",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0773",
@@ -16230,7 +16977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核配置\n\n操作系统概念：内核配置",
-    "slug": "内核配置"
+    "slug": "内核配置",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0774",
@@ -16251,7 +16999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备树\n\n操作系统概念：设备树",
-    "slug": "设备树"
+    "slug": "设备树",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0775",
@@ -16272,7 +17021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 平台设备\n\n操作系统概念：平台设备",
-    "slug": "平台设备"
+    "slug": "平台设备",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0776",
@@ -16293,7 +17043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 驱动模型\n\n操作系统概念：驱动模型",
-    "slug": "驱动模型"
+    "slug": "驱动模型",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0777",
@@ -16314,7 +17065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 驱动编写\n\n操作系统概念：驱动编写",
-    "slug": "驱动编写"
+    "slug": "驱动编写",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0778",
@@ -16335,7 +17087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符设备驱动\n\n操作系统概念：字符设备驱动",
-    "slug": "字符设备驱动"
+    "slug": "字符设备驱动",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0779",
@@ -16356,7 +17109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备号\n\n操作系统概念：设备号",
-    "slug": "设备号"
+    "slug": "设备号",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0780",
@@ -16377,7 +17131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备操作\n\n操作系统概念：设备操作",
-    "slug": "设备操作"
+    "slug": "设备操作",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0781",
@@ -16398,7 +17153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# file_operations\n\n操作系统概念：file_operations",
-    "slug": "file_operations"
+    "slug": "file_operations",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0782",
@@ -16419,7 +17175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# cdev\n\n操作系统概念：cdev",
-    "slug": "cdev"
+    "slug": "cdev",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0783",
@@ -16440,7 +17197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 注册设备\n\n操作系统概念：注册设备",
-    "slug": "注册设备"
+    "slug": "注册设备",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0784",
@@ -16461,7 +17219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备类\n\n操作系统概念：设备类",
-    "slug": "设备类"
+    "slug": "设备类",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0785",
@@ -16482,7 +17241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备创建\n\n操作系统概念：设备创建",
-    "slug": "设备创建"
+    "slug": "设备创建",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0786",
@@ -16503,7 +17263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# sysfs接口\n\n操作系统概念：sysfs接口",
-    "slug": "sysfs接口"
+    "slug": "sysfs接口",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0787",
@@ -16524,7 +17285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备树DTB\n\n操作系统概念：设备树DTB",
-    "slug": "设备树dtb"
+    "slug": "设备树dtb",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0788",
@@ -16545,7 +17307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备树DTS\n\n操作系统概念：设备树DTS",
-    "slug": "设备树dts"
+    "slug": "设备树dts",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0789",
@@ -16566,7 +17329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 设备树绑定\n\n操作系统概念：设备树绑定",
-    "slug": "设备树绑定"
+    "slug": "设备树绑定",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0790",
@@ -16587,7 +17351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中断处理程序\n\n操作系统概念：中断处理程序",
-    "slug": "中断处理程序"
+    "slug": "中断处理程序",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0791",
@@ -16608,7 +17373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中断号\n\n操作系统概念：中断号",
-    "slug": "中断号"
+    "slug": "中断号",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0792",
@@ -16629,7 +17395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 共享中断\n\n操作系统概念：共享中断",
-    "slug": "共享中断"
+    "slug": "共享中断",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0793",
@@ -16650,7 +17417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中断线\n\n操作系统概念：中断线",
-    "slug": "中断线"
+    "slug": "中断线",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0794",
@@ -16671,7 +17439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 中断控制器\n\n操作系统概念：中断控制器",
-    "slug": "中断控制器"
+    "slug": "中断控制器",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0795",
@@ -16692,7 +17461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# tasklet\n\n操作系统概念：tasklet",
-    "slug": "tasklet"
+    "slug": "tasklet",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0796",
@@ -16713,7 +17483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 工作队列\n\n操作系统概念：工作队列",
-    "slug": "工作队列"
+    "slug": "工作队列",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0797",
@@ -16734,7 +17505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 软中断\n\n操作系统概念：软中断",
-    "slug": "软中断"
+    "slug": "软中断",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0798",
@@ -16755,7 +17527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核线程\n\n操作系统概念：内核线程",
-    "slug": "内核线程"
+    "slug": "内核线程",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0799",
@@ -16776,12 +17549,13 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核同步\n\n操作系统概念：内核同步",
-    "slug": "内核同步"
+    "slug": "内核同步",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0800",
     "name": "自旋锁死锁",
-    "description": "操作系统概念：自旋锁死锁",
+    "description": "自旋锁的等待者会反复检查锁状态。若线程已经持有一个非递归自旋锁，又试图重复获取该锁，就可能一直自旋，无法到达释放锁的语句。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -16792,17 +17566,17 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "自旋锁死锁",
-    "summary": "操作系统概念：自旋锁死锁",
+    "summary": "自旋锁的等待者会反复检查锁状态。若线程已经持有一个非递归自旋锁，又试图重复获取该锁，就可能一直自旋，无法到达释放锁的语句。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 自旋锁死锁\n\n操作系统概念：自旋锁死锁",
+    "contentMarkdown": "自旋锁的等待者会反复检查锁状态。若线程已经持有一个非递归自旋锁，又试图重复获取该锁，就可能一直自旋，无法到达释放锁的语句。",
     "slug": "自旋锁死锁"
   },
   {
     "id": "os-kp-0801",
     "name": "读写锁死锁",
-    "description": "操作系统概念：读写锁死锁",
+    "description": "若两个读者都持有读锁并等待升级为独占写锁，它们可能互相阻塞。释放读锁再申请写锁时，应在获得写锁后重新检查受保护的条件。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -16813,11 +17587,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "读写锁死锁",
-    "summary": "操作系统概念：读写锁死锁",
+    "summary": "若两个读者都持有读锁并等待升级为独占写锁，它们可能互相阻塞。释放读锁再申请写锁时，应在获得写锁后重新检查受保护的条件。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 读写锁死锁\n\n操作系统概念：读写锁死锁",
+    "contentMarkdown": "若两个读者都持有读锁并等待升级为独占写锁，它们可能互相阻塞。释放读锁再申请写锁时，应在获得写锁后重新检查受保护的条件。",
     "slug": "读写锁死锁"
   },
   {
@@ -16839,7 +17613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 顺序锁\n\n操作系统概念：顺序锁",
-    "slug": "顺序锁"
+    "slug": "顺序锁",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0803",
@@ -16860,7 +17635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# RCU\n\n操作系统概念：RCU",
-    "slug": "rcu"
+    "slug": "rcu",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0804",
@@ -16881,7 +17657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 读复制更新\n\n操作系统概念：读复制更新",
-    "slug": "读复制更新"
+    "slug": "读复制更新",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0805",
@@ -16902,7 +17679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内核API\n\n操作系统概念：内核API",
-    "slug": "内核api"
+    "slug": "内核api",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0806",
@@ -16923,12 +17701,13 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存屏障\n\n操作系统概念：内存屏障",
-    "slug": "内存屏障"
+    "slug": "内存屏障",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-kp-0807",
     "name": "原子操作内核",
-    "description": "操作系统概念：原子操作内核",
+    "description": "原子读改写把读取、修改、写回视作不可分割的一次操作，可用于避免并发计数丢失更新。多个变量组成的不变式通常还需额外同步。",
     "category": "操作系统",
     "tags": [
       "操作系统"
@@ -16939,11 +17718,11 @@
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "原子操作内核",
-    "summary": "操作系统概念：原子操作内核",
+    "summary": "原子读改写把读取、修改、写回视作不可分割的一次操作，可用于避免并发计数丢失更新。多个变量组成的不变式通常还需额外同步。",
     "relatedQuestions": [],
     "relatedCases": [],
     "glossary": [],
-    "contentMarkdown": "# 原子操作内核\n\n操作系统概念：原子操作内核",
+    "contentMarkdown": "原子读改写把读取、修改、写回视作不可分割的一次操作，可用于避免并发计数丢失更新。多个变量组成的不变式通常还需额外同步。",
     "slug": "原子操作内核"
   }
 ]

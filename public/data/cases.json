@@ -17,7 +17,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例1"
+    "slug": "进程状态转换案例1",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-002",
@@ -37,7 +38,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例2"
+    "slug": "进程调度案例2",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-003",
@@ -57,7 +59,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例3"
+    "slug": "fcfs调度案例3",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-004",
@@ -77,7 +80,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例4"
+    "slug": "sjf调度案例4",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-005",
@@ -97,7 +101,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例5"
+    "slug": "时间片轮转案例5",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-006",
@@ -117,7 +122,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例6"
+    "slug": "多级反馈队列案例6",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-007",
@@ -137,7 +143,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例7"
+    "slug": "生产者消费者案例7",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-008",
@@ -157,7 +164,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例8"
+    "slug": "读者写者案例8",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-009",
@@ -177,7 +185,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例9"
+    "slug": "哲学家进餐案例9",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-010",
@@ -197,7 +206,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例10"
+    "slug": "信号量pv分析案例10",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-011",
@@ -217,7 +227,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例11"
+    "slug": "死锁判断案例11",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-012",
@@ -237,7 +248,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例12"
+    "slug": "死锁预防案例12",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-013",
@@ -257,7 +269,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例13"
+    "slug": "银行家算法案例13",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-014",
@@ -277,7 +290,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例14"
+    "slug": "分页地址转换案例14",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-015",
@@ -297,7 +311,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例15"
+    "slug": "页表查询案例15",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-016",
@@ -317,7 +332,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例16"
+    "slug": "tlb命中率案例16",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-017",
@@ -337,7 +353,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例17"
+    "slug": "fifo页面置换案例17",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-018",
@@ -357,7 +374,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例18"
+    "slug": "lru页面置换案例18",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-019",
@@ -377,7 +395,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例19"
+    "slug": "clock页面置换案例19",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-020",
@@ -397,7 +416,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例20"
+    "slug": "文件目录案例20",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-021",
@@ -417,7 +437,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例21"
+    "slug": "文件分配方式案例21",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-022",
@@ -437,7 +458,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例22"
+    "slug": "空闲空间管理案例22",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-023",
@@ -457,7 +479,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例23"
+    "slug": "磁盘调度案例23",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-024",
@@ -477,7 +500,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例24"
+    "slug": "linux权限案例24",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-025",
@@ -497,7 +521,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例25"
+    "slug": "shell命令案例25",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-026",
@@ -517,7 +542,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例26"
+    "slug": "期末综合题案例26",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-027",
@@ -537,7 +563,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例27"
+    "slug": "408os综合题案例27",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-028",
@@ -557,7 +584,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例28"
+    "slug": "进程状态转换案例28",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-029",
@@ -577,7 +605,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例29"
+    "slug": "进程调度案例29",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-030",
@@ -597,7 +626,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例30"
+    "slug": "fcfs调度案例30",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-031",
@@ -617,7 +647,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例31"
+    "slug": "sjf调度案例31",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-032",
@@ -637,7 +668,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例32"
+    "slug": "时间片轮转案例32",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-033",
@@ -657,7 +689,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例33"
+    "slug": "多级反馈队列案例33",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-034",
@@ -677,7 +710,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例34"
+    "slug": "生产者消费者案例34",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-035",
@@ -697,7 +731,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例35"
+    "slug": "读者写者案例35",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-036",
@@ -717,7 +752,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例36"
+    "slug": "哲学家进餐案例36",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-037",
@@ -737,7 +773,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例37"
+    "slug": "信号量pv分析案例37",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-038",
@@ -757,7 +794,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例38"
+    "slug": "死锁判断案例38",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-039",
@@ -777,7 +815,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例39"
+    "slug": "死锁预防案例39",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-040",
@@ -797,7 +836,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例40"
+    "slug": "银行家算法案例40",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-041",
@@ -817,7 +857,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例41"
+    "slug": "分页地址转换案例41",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-042",
@@ -837,7 +878,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例42"
+    "slug": "页表查询案例42",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-043",
@@ -857,7 +899,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例43"
+    "slug": "tlb命中率案例43",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-044",
@@ -877,7 +920,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例44"
+    "slug": "fifo页面置换案例44",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-045",
@@ -897,7 +941,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例45"
+    "slug": "lru页面置换案例45",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-046",
@@ -917,7 +962,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例46"
+    "slug": "clock页面置换案例46",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-047",
@@ -937,7 +983,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例47"
+    "slug": "文件目录案例47",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-048",
@@ -957,7 +1004,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例48"
+    "slug": "文件分配方式案例48",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-049",
@@ -977,7 +1025,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例49"
+    "slug": "空闲空间管理案例49",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-050",
@@ -997,7 +1046,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例50"
+    "slug": "磁盘调度案例50",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-051",
@@ -1017,7 +1067,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例51"
+    "slug": "linux权限案例51",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-052",
@@ -1037,7 +1088,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例52"
+    "slug": "shell命令案例52",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-053",
@@ -1057,7 +1109,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例53"
+    "slug": "期末综合题案例53",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-054",
@@ -1077,7 +1130,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例54"
+    "slug": "408os综合题案例54",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-055",
@@ -1097,7 +1151,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例55"
+    "slug": "进程状态转换案例55",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-056",
@@ -1117,7 +1172,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例56"
+    "slug": "进程调度案例56",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-057",
@@ -1137,7 +1193,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例57"
+    "slug": "fcfs调度案例57",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-058",
@@ -1157,7 +1214,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例58"
+    "slug": "sjf调度案例58",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-059",
@@ -1177,7 +1235,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例59"
+    "slug": "时间片轮转案例59",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-060",
@@ -1197,7 +1256,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例60"
+    "slug": "多级反馈队列案例60",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-061",
@@ -1217,7 +1277,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例61"
+    "slug": "生产者消费者案例61",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-062",
@@ -1237,7 +1298,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例62"
+    "slug": "读者写者案例62",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-063",
@@ -1257,7 +1319,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例63"
+    "slug": "哲学家进餐案例63",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-064",
@@ -1277,7 +1340,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例64"
+    "slug": "信号量pv分析案例64",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-065",
@@ -1297,7 +1361,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例65"
+    "slug": "死锁判断案例65",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-066",
@@ -1317,7 +1382,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例66"
+    "slug": "死锁预防案例66",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-067",
@@ -1337,7 +1403,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例67"
+    "slug": "银行家算法案例67",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-068",
@@ -1357,7 +1424,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例68"
+    "slug": "分页地址转换案例68",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-069",
@@ -1377,7 +1445,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例69"
+    "slug": "页表查询案例69",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-070",
@@ -1397,7 +1466,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例70"
+    "slug": "tlb命中率案例70",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-071",
@@ -1417,7 +1487,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例71"
+    "slug": "fifo页面置换案例71",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-072",
@@ -1437,7 +1508,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例72"
+    "slug": "lru页面置换案例72",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-073",
@@ -1457,7 +1529,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例73"
+    "slug": "clock页面置换案例73",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-074",
@@ -1477,7 +1550,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例74"
+    "slug": "文件目录案例74",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-075",
@@ -1497,7 +1571,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例75"
+    "slug": "文件分配方式案例75",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-076",
@@ -1517,7 +1592,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例76"
+    "slug": "空闲空间管理案例76",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-077",
@@ -1537,7 +1613,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例77"
+    "slug": "磁盘调度案例77",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-078",
@@ -1557,7 +1634,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例78"
+    "slug": "linux权限案例78",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-079",
@@ -1577,7 +1655,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例79"
+    "slug": "shell命令案例79",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-080",
@@ -1597,7 +1676,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例80"
+    "slug": "期末综合题案例80",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-081",
@@ -1617,7 +1697,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例81"
+    "slug": "408os综合题案例81",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-082",
@@ -1637,7 +1718,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例82"
+    "slug": "进程状态转换案例82",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-083",
@@ -1657,7 +1739,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例83"
+    "slug": "进程调度案例83",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-084",
@@ -1677,7 +1760,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例84"
+    "slug": "fcfs调度案例84",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-085",
@@ -1697,7 +1781,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例85"
+    "slug": "sjf调度案例85",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-086",
@@ -1717,7 +1802,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例86"
+    "slug": "时间片轮转案例86",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-087",
@@ -1737,7 +1823,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例87"
+    "slug": "多级反馈队列案例87",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-088",
@@ -1757,7 +1844,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例88"
+    "slug": "生产者消费者案例88",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-089",
@@ -1777,7 +1865,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例89"
+    "slug": "读者写者案例89",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-090",
@@ -1797,7 +1886,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例90"
+    "slug": "哲学家进餐案例90",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-091",
@@ -1817,7 +1907,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例91"
+    "slug": "信号量pv分析案例91",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-092",
@@ -1837,7 +1928,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例92"
+    "slug": "死锁判断案例92",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-093",
@@ -1857,7 +1949,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例93"
+    "slug": "死锁预防案例93",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-094",
@@ -1877,7 +1970,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例94"
+    "slug": "银行家算法案例94",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-095",
@@ -1897,7 +1991,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例95"
+    "slug": "分页地址转换案例95",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-096",
@@ -1917,7 +2012,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例96"
+    "slug": "页表查询案例96",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-097",
@@ -1937,7 +2033,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例97"
+    "slug": "tlb命中率案例97",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-098",
@@ -1957,7 +2054,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例98"
+    "slug": "fifo页面置换案例98",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-099",
@@ -1977,7 +2075,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例99"
+    "slug": "lru页面置换案例99",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-100",
@@ -1997,7 +2096,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例100"
+    "slug": "clock页面置换案例100",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-101",
@@ -2017,7 +2117,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例101"
+    "slug": "文件目录案例101",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-102",
@@ -2037,7 +2138,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例102"
+    "slug": "文件分配方式案例102",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-103",
@@ -2057,7 +2159,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例103"
+    "slug": "空闲空间管理案例103",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-104",
@@ -2077,7 +2180,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例104"
+    "slug": "磁盘调度案例104",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-105",
@@ -2097,7 +2201,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例105"
+    "slug": "linux权限案例105",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-106",
@@ -2117,7 +2222,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例106"
+    "slug": "shell命令案例106",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-107",
@@ -2137,7 +2243,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例107"
+    "slug": "期末综合题案例107",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-108",
@@ -2157,7 +2264,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例108"
+    "slug": "408os综合题案例108",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-109",
@@ -2177,7 +2285,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例109"
+    "slug": "进程状态转换案例109",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-110",
@@ -2197,7 +2306,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例110"
+    "slug": "进程调度案例110",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-111",
@@ -2217,7 +2327,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例111"
+    "slug": "fcfs调度案例111",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-112",
@@ -2237,7 +2348,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例112"
+    "slug": "sjf调度案例112",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-113",
@@ -2257,7 +2369,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例113"
+    "slug": "时间片轮转案例113",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-114",
@@ -2277,7 +2390,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例114"
+    "slug": "多级反馈队列案例114",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-115",
@@ -2297,7 +2411,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例115"
+    "slug": "生产者消费者案例115",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-116",
@@ -2317,7 +2432,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例116"
+    "slug": "读者写者案例116",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-117",
@@ -2337,7 +2453,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例117"
+    "slug": "哲学家进餐案例117",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-118",
@@ -2357,7 +2474,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例118"
+    "slug": "信号量pv分析案例118",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-119",
@@ -2377,7 +2495,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例119"
+    "slug": "死锁判断案例119",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-120",
@@ -2397,7 +2516,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例120"
+    "slug": "死锁预防案例120",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-121",
@@ -2417,7 +2537,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例121"
+    "slug": "银行家算法案例121",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-122",
@@ -2437,7 +2558,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例122"
+    "slug": "分页地址转换案例122",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-123",
@@ -2457,7 +2579,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例123"
+    "slug": "页表查询案例123",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-124",
@@ -2477,7 +2600,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例124"
+    "slug": "tlb命中率案例124",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-125",
@@ -2497,7 +2621,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例125"
+    "slug": "fifo页面置换案例125",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-126",
@@ -2517,7 +2642,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例126"
+    "slug": "lru页面置换案例126",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-127",
@@ -2537,7 +2663,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例127"
+    "slug": "clock页面置换案例127",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-128",
@@ -2557,7 +2684,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例128"
+    "slug": "文件目录案例128",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-129",
@@ -2577,7 +2705,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例129"
+    "slug": "文件分配方式案例129",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-130",
@@ -2597,7 +2726,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例130"
+    "slug": "空闲空间管理案例130",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-131",
@@ -2617,7 +2747,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例131"
+    "slug": "磁盘调度案例131",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-132",
@@ -2637,7 +2768,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例132"
+    "slug": "linux权限案例132",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-133",
@@ -2657,7 +2789,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例133"
+    "slug": "shell命令案例133",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-134",
@@ -2677,7 +2810,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例134"
+    "slug": "期末综合题案例134",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-135",
@@ -2697,7 +2831,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例135"
+    "slug": "408os综合题案例135",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-136",
@@ -2717,7 +2852,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例136"
+    "slug": "进程状态转换案例136",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-137",
@@ -2737,7 +2873,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例137"
+    "slug": "进程调度案例137",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-138",
@@ -2757,7 +2894,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例138"
+    "slug": "fcfs调度案例138",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-139",
@@ -2777,7 +2915,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例139"
+    "slug": "sjf调度案例139",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-140",
@@ -2797,7 +2936,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例140"
+    "slug": "时间片轮转案例140",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-141",
@@ -2817,7 +2957,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例141"
+    "slug": "多级反馈队列案例141",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-142",
@@ -2837,7 +2978,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例142"
+    "slug": "生产者消费者案例142",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-143",
@@ -2857,7 +2999,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例143"
+    "slug": "读者写者案例143",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-144",
@@ -2877,7 +3020,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例144"
+    "slug": "哲学家进餐案例144",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-145",
@@ -2897,7 +3041,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例145"
+    "slug": "信号量pv分析案例145",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-146",
@@ -2917,7 +3062,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例146"
+    "slug": "死锁判断案例146",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-147",
@@ -2937,7 +3083,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例147"
+    "slug": "死锁预防案例147",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-148",
@@ -2957,7 +3104,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例148"
+    "slug": "银行家算法案例148",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-149",
@@ -2977,7 +3125,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例149"
+    "slug": "分页地址转换案例149",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-150",
@@ -2997,7 +3146,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例150"
+    "slug": "页表查询案例150",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-151",
@@ -3017,7 +3167,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例151"
+    "slug": "tlb命中率案例151",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-152",
@@ -3037,7 +3188,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例152"
+    "slug": "fifo页面置换案例152",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-153",
@@ -3057,7 +3209,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例153"
+    "slug": "lru页面置换案例153",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-154",
@@ -3077,7 +3230,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例154"
+    "slug": "clock页面置换案例154",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-155",
@@ -3097,7 +3251,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例155"
+    "slug": "文件目录案例155",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-156",
@@ -3117,7 +3272,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例156"
+    "slug": "文件分配方式案例156",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-157",
@@ -3137,7 +3293,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例157"
+    "slug": "空闲空间管理案例157",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-158",
@@ -3157,7 +3314,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例158"
+    "slug": "磁盘调度案例158",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-159",
@@ -3177,7 +3335,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例159"
+    "slug": "linux权限案例159",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-160",
@@ -3197,7 +3356,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例160"
+    "slug": "shell命令案例160",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-161",
@@ -3217,7 +3377,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例161"
+    "slug": "期末综合题案例161",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-162",
@@ -3237,7 +3398,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例162"
+    "slug": "408os综合题案例162",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-163",
@@ -3257,7 +3419,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例163"
+    "slug": "进程状态转换案例163",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-164",
@@ -3277,7 +3440,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例164"
+    "slug": "进程调度案例164",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-165",
@@ -3297,7 +3461,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例165"
+    "slug": "fcfs调度案例165",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-166",
@@ -3317,7 +3482,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例166"
+    "slug": "sjf调度案例166",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-167",
@@ -3337,7 +3503,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例167"
+    "slug": "时间片轮转案例167",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-168",
@@ -3357,7 +3524,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例168"
+    "slug": "多级反馈队列案例168",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-169",
@@ -3377,7 +3545,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例169"
+    "slug": "生产者消费者案例169",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-170",
@@ -3397,7 +3566,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例170"
+    "slug": "读者写者案例170",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-171",
@@ -3417,7 +3587,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例171"
+    "slug": "哲学家进餐案例171",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-172",
@@ -3437,7 +3608,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例172"
+    "slug": "信号量pv分析案例172",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-173",
@@ -3457,7 +3629,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例173"
+    "slug": "死锁判断案例173",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-174",
@@ -3477,7 +3650,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例174"
+    "slug": "死锁预防案例174",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-175",
@@ -3497,7 +3671,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例175"
+    "slug": "银行家算法案例175",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-176",
@@ -3517,7 +3692,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例176"
+    "slug": "分页地址转换案例176",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-177",
@@ -3537,7 +3713,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例177"
+    "slug": "页表查询案例177",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-178",
@@ -3557,7 +3734,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例178"
+    "slug": "tlb命中率案例178",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-179",
@@ -3577,7 +3755,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例179"
+    "slug": "fifo页面置换案例179",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-180",
@@ -3597,7 +3776,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例180"
+    "slug": "lru页面置换案例180",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-181",
@@ -3617,7 +3797,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例181"
+    "slug": "clock页面置换案例181",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-182",
@@ -3637,7 +3818,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例182"
+    "slug": "文件目录案例182",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-183",
@@ -3657,7 +3839,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例183"
+    "slug": "文件分配方式案例183",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-184",
@@ -3677,7 +3860,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例184"
+    "slug": "空闲空间管理案例184",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-185",
@@ -3697,7 +3881,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例185"
+    "slug": "磁盘调度案例185",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-186",
@@ -3717,7 +3902,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例186"
+    "slug": "linux权限案例186",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-187",
@@ -3737,7 +3923,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例187"
+    "slug": "shell命令案例187",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-188",
@@ -3757,7 +3944,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例188"
+    "slug": "期末综合题案例188",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-189",
@@ -3777,7 +3965,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例189"
+    "slug": "408os综合题案例189",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-190",
@@ -3797,7 +3986,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例190"
+    "slug": "进程状态转换案例190",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-191",
@@ -3817,7 +4007,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例191"
+    "slug": "进程调度案例191",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-192",
@@ -3837,7 +4028,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例192"
+    "slug": "fcfs调度案例192",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-193",
@@ -3857,7 +4049,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例193"
+    "slug": "sjf调度案例193",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-194",
@@ -3877,7 +4070,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例194"
+    "slug": "时间片轮转案例194",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-195",
@@ -3897,7 +4091,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例195"
+    "slug": "多级反馈队列案例195",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-196",
@@ -3917,7 +4112,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例196"
+    "slug": "生产者消费者案例196",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-197",
@@ -3937,7 +4133,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例197"
+    "slug": "读者写者案例197",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-198",
@@ -3957,7 +4154,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例198"
+    "slug": "哲学家进餐案例198",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-199",
@@ -3977,7 +4175,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例199"
+    "slug": "信号量pv分析案例199",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-200",
@@ -3997,7 +4196,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例200"
+    "slug": "死锁判断案例200",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-201",
@@ -4017,7 +4217,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例201"
+    "slug": "死锁预防案例201",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-202",
@@ -4037,7 +4238,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例202"
+    "slug": "银行家算法案例202",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-203",
@@ -4057,7 +4259,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例203"
+    "slug": "分页地址转换案例203",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-204",
@@ -4077,7 +4280,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例204"
+    "slug": "页表查询案例204",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-205",
@@ -4097,7 +4301,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例205"
+    "slug": "tlb命中率案例205",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-206",
@@ -4117,7 +4322,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例206"
+    "slug": "fifo页面置换案例206",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-207",
@@ -4137,7 +4343,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例207"
+    "slug": "lru页面置换案例207",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-208",
@@ -4157,7 +4364,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例208"
+    "slug": "clock页面置换案例208",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-209",
@@ -4177,7 +4385,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例209"
+    "slug": "文件目录案例209",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-210",
@@ -4197,7 +4406,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例210"
+    "slug": "文件分配方式案例210",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-211",
@@ -4217,7 +4427,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例211"
+    "slug": "空闲空间管理案例211",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-212",
@@ -4237,7 +4448,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例212"
+    "slug": "磁盘调度案例212",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-213",
@@ -4257,7 +4469,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例213"
+    "slug": "linux权限案例213",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-214",
@@ -4277,7 +4490,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例214"
+    "slug": "shell命令案例214",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-215",
@@ -4297,7 +4511,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例215"
+    "slug": "期末综合题案例215",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-216",
@@ -4317,7 +4532,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例216"
+    "slug": "408os综合题案例216",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-217",
@@ -4337,7 +4553,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例217"
+    "slug": "进程状态转换案例217",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-218",
@@ -4357,7 +4574,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例218"
+    "slug": "进程调度案例218",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-219",
@@ -4377,7 +4595,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例219"
+    "slug": "fcfs调度案例219",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-220",
@@ -4397,7 +4616,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例220"
+    "slug": "sjf调度案例220",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-221",
@@ -4417,7 +4637,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例221"
+    "slug": "时间片轮转案例221",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-222",
@@ -4437,7 +4658,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例222"
+    "slug": "多级反馈队列案例222",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-223",
@@ -4457,7 +4679,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例223"
+    "slug": "生产者消费者案例223",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-224",
@@ -4477,7 +4700,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例224"
+    "slug": "读者写者案例224",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-225",
@@ -4497,7 +4721,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例225"
+    "slug": "哲学家进餐案例225",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-226",
@@ -4517,7 +4742,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例226"
+    "slug": "信号量pv分析案例226",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-227",
@@ -4537,7 +4763,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例227"
+    "slug": "死锁判断案例227",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-228",
@@ -4557,7 +4784,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例228"
+    "slug": "死锁预防案例228",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-229",
@@ -4577,7 +4805,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例229"
+    "slug": "银行家算法案例229",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-230",
@@ -4597,7 +4826,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例230"
+    "slug": "分页地址转换案例230",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-231",
@@ -4617,7 +4847,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例231"
+    "slug": "页表查询案例231",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-232",
@@ -4637,7 +4868,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例232"
+    "slug": "tlb命中率案例232",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-233",
@@ -4657,7 +4889,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例233"
+    "slug": "fifo页面置换案例233",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-234",
@@ -4677,7 +4910,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过LRU页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "lru页面置换案例234"
+    "slug": "lru页面置换案例234",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-235",
@@ -4697,7 +4931,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过CLOCK页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "clock页面置换案例235"
+    "slug": "clock页面置换案例235",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-236",
@@ -4717,7 +4952,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件目录掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件目录案例236"
+    "slug": "文件目录案例236",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-237",
@@ -4737,7 +4973,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过文件分配方式掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "文件分配方式案例237"
+    "slug": "文件分配方式案例237",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-238",
@@ -4757,7 +4994,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过空闲空间管理掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "空闲空间管理案例238"
+    "slug": "空闲空间管理案例238",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-239",
@@ -4777,7 +5015,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过磁盘调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "磁盘调度案例239"
+    "slug": "磁盘调度案例239",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-240",
@@ -4797,7 +5036,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Linux权限掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "linux权限案例240"
+    "slug": "linux权限案例240",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-241",
@@ -4817,7 +5057,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过Shell命令掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "shell命令案例241"
+    "slug": "shell命令案例241",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-242",
@@ -4837,7 +5078,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过期末综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "期末综合题案例242"
+    "slug": "期末综合题案例242",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-243",
@@ -4857,7 +5099,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过408OS综合题掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "408os综合题案例243"
+    "slug": "408os综合题案例243",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-244",
@@ -4877,7 +5120,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程状态转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程状态转换案例244"
+    "slug": "进程状态转换案例244",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-245",
@@ -4897,7 +5141,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过进程调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "进程调度案例245"
+    "slug": "进程调度案例245",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-246",
@@ -4917,7 +5162,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FCFS调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fcfs调度案例246"
+    "slug": "fcfs调度案例246",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-247",
@@ -4937,7 +5183,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过SJF调度掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "sjf调度案例247"
+    "slug": "sjf调度案例247",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-248",
@@ -4957,7 +5204,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过时间片轮转掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "时间片轮转案例248"
+    "slug": "时间片轮转案例248",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-249",
@@ -4977,7 +5225,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过多级反馈队列掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "多级反馈队列案例249"
+    "slug": "多级反馈队列案例249",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-250",
@@ -4997,7 +5246,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过生产者消费者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "生产者消费者案例250"
+    "slug": "生产者消费者案例250",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-251",
@@ -5017,7 +5267,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过读者写者掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "读者写者案例251"
+    "slug": "读者写者案例251",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-252",
@@ -5037,7 +5288,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过哲学家进餐掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "哲学家进餐案例252"
+    "slug": "哲学家进餐案例252",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-253",
@@ -5057,7 +5309,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过信号量PV分析掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "信号量pv分析案例253"
+    "slug": "信号量pv分析案例253",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-254",
@@ -5077,7 +5330,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁判断掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁判断案例254"
+    "slug": "死锁判断案例254",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-255",
@@ -5097,7 +5351,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过死锁预防掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "死锁预防案例255"
+    "slug": "死锁预防案例255",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-256",
@@ -5117,7 +5372,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过银行家算法掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "银行家算法案例256"
+    "slug": "银行家算法案例256",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-257",
@@ -5137,7 +5393,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过分页地址转换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页地址转换案例257"
+    "slug": "分页地址转换案例257",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-258",
@@ -5157,7 +5414,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过页表查询掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "页表查询案例258"
+    "slug": "页表查询案例258",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-259",
@@ -5177,7 +5435,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过TLB命中率掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "tlb命中率案例259"
+    "slug": "tlb命中率案例259",
+    "editorialStatus": "draft"
   },
   {
     "id": "os-case-260",
@@ -5197,6 +5456,20 @@
     "backgroundMarkdown": "# 案例背景\n\n通过FIFO页面置换掌握操作系统方法",
     "tasksMarkdown": "# 实战任务\n\n1. **理解问题**: 分析条件\n2. **选择方法**: 选择概念公式\n3. **计算推导**: 推导\n4. **验证**: 检查\n5. **总结**: 方法归纳",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "fifo页面置换案例260"
+    "slug": "fifo页面置换案例260",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "case-operating-system-workshop",
+    "slug": "workshop-operating-system",
+    "title": "手算轮转调度的等待时间",
+    "summary": "画甘特图并算两个进程的等待时间。",
+    "difficulty": "medium",
+    "tags": [],
+    "backgroundMarkdown": "进程 A、B 在时刻0同时就绪，按 A、B 顺序排队，CPU 需求分别5和3，时间片2，忽略切换成本和 I/O。",
+    "tasksMarkdown": "画甘特图并算两个进程的等待时间。",
+    "referenceMarkdown": "0–2 A，2–4 B，4–6 A，6–7 B，7–8 A。A 周转8减运行5，等待3；B 周转7减运行3，等待4。平均等待3.5。",
+    "knowledgePoints": [],
+    "estimatedMinutes": 15
   }
 ]

@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "操作系统学习与题库训练",
+  "name": "OpenSkill Galaxy — 操作系统学习与题库训练",
+  "description": "面向计算机专业学生软件工程学生408考研后端开发嵌入式开发和系统编程学习者系统学习操作系统概念进程线程调度同步互斥死锁内存管理虚拟内存文件系统IO管理和Linux基础的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-operating-system/",
+  "scope": "/module-operating-system/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

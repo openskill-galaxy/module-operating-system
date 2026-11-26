@@ -1,74 +1,78 @@
 [
   {
     "id": "mod-operating-system-c-1",
-    "title": "操作系统学习与题库训练 架构原理与初始化",
+    "title": "进程、线程与 CPU 调度机制",
     "slug": "course-1",
-    "summary": "深度探索 操作系统学习与题库训练 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "深入理解进程/线程/协程的资源边界与切换开销，掌握 Linux CFS 调度器、进程状态机与僵尸进程治理。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 57,
+    "estimatedHours": 10,
     "lessons": [
       "mod-operating-system-l-1",
       "mod-operating-system-l-2"
     ],
     "tags": [
-      "操作系统",
-      "408",
       "进程",
       "线程",
-      "调度",
-      "死锁",
-      "虚拟内存",
-      "文件系统",
-      "Linux"
+      "上下文切换",
+      "CFS调度"
     ]
   },
   {
     "id": "mod-operating-system-c-2",
-    "title": "操作系统学习与题库训练 核心机制与开发实战",
+    "title": "并发同步、锁机制与死锁治理",
     "slug": "course-2",
-    "summary": "掌握 操作系统学习与题库训练 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "系统对比互斥锁、自旋锁、读写锁与无锁 CAS 原子操作，掌握死锁四大条件与工程防死锁规范。",
     "order": 2,
-    "difficulty": "easy",
-    "estimatedHours": 57,
+    "difficulty": "medium",
+    "estimatedHours": 12,
     "lessons": [
       "mod-operating-system-l-3",
       "mod-operating-system-l-4"
     ],
     "tags": [
-      "操作系统",
-      "408",
-      "进程",
-      "线程",
-      "调度",
-      "死锁",
-      "虚拟内存",
-      "文件系统",
-      "Linux"
+      "互斥锁",
+      "自旋锁",
+      "CAS",
+      "死锁"
     ]
   },
   {
     "id": "mod-operating-system-c-3",
-    "title": "操作系统学习与题库训练 高级优化与生产部署",
+    "title": "虚拟内存、页表与写时复制",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "吃透虚拟地址翻译、多级页表与 TLB 快表加速，理解缺页中断、fork 写时复制（COW）与 OOM Killer。",
     "order": 3,
-    "difficulty": "easy",
-    "estimatedHours": 57,
+    "difficulty": "medium",
+    "estimatedHours": 12,
     "lessons": [
       "mod-operating-system-l-5",
       "mod-operating-system-l-6"
     ],
     "tags": [
-      "操作系统",
-      "408",
-      "进程",
-      "线程",
-      "调度",
-      "死锁",
       "虚拟内存",
-      "文件系统",
-      "Linux"
+      "多级页表",
+      "TLB",
+      "写时复制"
+    ]
+  },
+  {
+    "id": "mod-operating-system-c-4",
+    "title": "文件系统、Page Cache 与 IO 多路复用",
+    "slug": "course-4",
+    "summary": "掌握 VFS/Inode/Page Cache 与 fsync 持久化语义，深入剖析 epoll 红黑树+就绪队列与 sendfile 零拷贝。",
+    "order": 4,
+    "difficulty": "hard",
+    "estimatedHours": 12,
+    "lessons": [
+      "mod-operating-system-l-7",
+      "mod-operating-system-l-8"
+    ],
+    "tags": [
+      "Inode",
+      "Page Cache",
+      "epoll",
+      "零拷贝"
     ]
   }
 ]

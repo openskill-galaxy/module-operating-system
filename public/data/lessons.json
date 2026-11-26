@@ -3,66 +3,129 @@
     "id": "mod-operating-system-l-1",
     "courseId": "mod-operating-system-c-1",
     "order": 1,
-    "title": "操作系统学习与题库训练 环境依赖搭建与运行机制",
+    "title": "进程、线程、协程与上下文切换代价",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 操作系统学习与题库训练 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `操作系统学习与题库训练` 的开发实践中，`操作系统学习与题库训练 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 操作系统学习与题库训练 生产实践示例\nconsole.log(\"Initializing 操作系统学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "从地址空间、切换开销与隔离性三个维度彻底区分进程、线程与用户态协程。",
+    "contentMarkdown": "# 进程、线程、协程与上下文切换代价\n\n## 1. 三种执行单元对比\n\n| 维度 | 进程（Process） | 线程（Thread） | 用户态协程（Goroutine/Coroutine） |\n| :--- | :--- | :--- | :--- |\n| 核心角色 | **资源分配**的基本单位 | **CPU 调度**的基本单位 | 用户态轻量执行流 |\n| 内存空间 | 独立虚拟地址空间 | 共享进程堆与文件描述符，独立栈 | 共享进程地址空间，动态小栈（约 2KB 起） |\n| 切换开销 | 最高（切换页表 CR3，导致 **TLB 刷新**） | 中等（保存/恢复内核栈与寄存器，无需切页表） | 极低（纯用户态寄存器保存，几十纳秒） |\n| 崩溃隔离 | 强隔离，互不影响 | 一线程野指针崩溃会带走整个进程 | 需在运行时内做异常捕获隔离 |\n\n## 2. 为什么上下文切换过多会拖慢服务？\n上下文切换不仅耗费直接的寄存器保存时间（几微秒），更大的隐性代价是 **CPU L1/L2 Cache 变冷（Cache Miss 飙升）**。线上若观察到 `vmstat` 中 `cs`（context switches）持续异常高，往往意味着线程池开得远超 CPU 核数或锁竞争极其激烈。\n\n> [!TIP]\n> 经验法则：CPU 密集型线程池大小设为 `CPU 核数 + 1`；IO 密集型再按等待占比适当放大，切忌盲目创建数千个内核线程。",
+    "knowledgePoints": [
+      "os-kp-0011",
+      "os-kp-0019",
+      "os-kp-0021",
+      "os-kp-0018"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-operating-system-l-2",
     "courseId": "mod-operating-system-c-1",
     "order": 2,
-    "title": "操作系统学习与题库训练 配置文件覆盖与属性解析",
+    "title": "Linux CFS 调度器、僵尸/孤儿进程与 IPC",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 操作系统学习与题库训练 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `操作系统学习与题库训练` 的开发实践中，`操作系统学习与题库训练 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 操作系统学习与题库训练 生产实践示例\nconsole.log(\"Initializing 操作系统学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "理解完全公平调度器（vruntime 红黑树）原理、僵尸进程成因与回收方式，以及主流进程间通信（IPC）选型。",
+    "contentMarkdown": "# Linux CFS 调度器、僵尸/孤儿进程与 IPC\n\n## 1. CFS（完全公平调度器）如何分配 CPU？\nLinux CFS 不再依赖固定时间片，而是为每个可运行任务记录虚拟运行时间 **`vruntime`**，并用红黑树维护所有就绪任务。每次调度直接挑选红黑树最左节点（`vruntime` 最小的任务）执行；优先级（`nice` 值）越高的任务，`vruntime` 增长越慢，从而自然获得更多物理 CPU 时间。\n\n## 2. 孤儿进程 vs 僵尸进程\n- **孤儿进程**：父进程先退出，子进程仍在运行。内核会自动将其过继给 PID 1（`init`/`systemd`）接管，**无危害**。\n- **僵尸进程（Zombie / `Z` 状态）**：子进程已终止，但父进程未调用 `wait()`/`waitpid()` 回收其退出状态与 PID。大量僵尸进程会耗尽系统 PID 号池！容器内运行多进程服务时，常引入 `tini` 作为 PID 1 专门负责回收僵尸子进程。\n\n## 3. 进程间通信（IPC）速查\n- **管道（Pipe）/ FIFO**：单向字节流，适合父子进程或命令行流式衔接。\n- **共享内存（Shared Memory）**：**速度最快**（零拷贝直读写同一物理页），但必须配合信号量或互斥锁做同步。\n- **Unix Domain Socket**：本机进程通信利器（如 Nginx ↔ PHP-FPM / Docker Daemon），比本地 TCP 省去协议栈校验与路由开销。",
+    "knowledgePoints": [
+      "os-kp-0027",
+      "os-kp-0017",
+      "os-kp-0723"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-operating-system-l-3",
     "courseId": "mod-operating-system-c-2",
     "order": 1,
-    "title": "操作系统学习与题库训练 API 接口规范与数据通信",
+    "title": "互斥锁、自旋锁、读写锁与无锁 CAS",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 操作系统学习与题库训练 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `操作系统学习与题库训练` 的开发实践中，`操作系统学习与题库训练 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 操作系统学习与题库训练 生产实践示例\nconsole.log(\"Initializing 操作系统学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "掌握各类锁的底层阻塞/忙等代价，以及利用 CPU 原子指令 CAS 实现高性能无锁计数器。",
+    "contentMarkdown": "# 互斥锁、自旋锁、读写锁与无锁 CAS\n\n## 1. 常见同步原语选型对比\n\n| 同步机制 | 竞争失败行为 | 适用场景 |\n| :--- | :--- | :--- |\n| **互斥锁（Mutex）** | 休眠让出 CPU，触发上下文切换 | 临界区耗时较长或含 IO 操作 |\n| **自旋锁（Spinlock）** | 循环忙等不释放 CPU | **多核**且临界区极短（几十纳秒），避免两次切换开销 |\n| **读写锁（RWLock）** | 读读共享、读写互斥、写写互斥 | 读远多于写的配置表/本地缓存 |\n| **CAS 原子操作** | 硬件指令 `CMPXCHG` 乐观重试 | 计数器、状态位切换、无锁队列 |\n\n## 2. CAS 与 ABA 问题\nCAS（Compare-And-Swap）检查内存当前值是否等于预期旧值，相等则原子替换为新值，否则循环重试。在链表等指针结构中可能出现 **ABA 问题**（值从 A 改为 B 又改回 A，CAS 误以为没变过），标准解法是引入**递增版本号**（如 Java `AtomicStampedReference`）。\n\n```c\n// C11 原子操作示例：无锁并发累加\n#include <stdatomic.h>\n\natomic_long counter = 0;\n\nvoid inc_safe(void) {\n    atomic_fetch_add_explicit(&counter, 1, memory_order_relaxed);\n}\n```",
+    "knowledgePoints": [
+      "os-kp-0038",
+      "os-kp-0800",
+      "os-kp-0801",
+      "os-kp-0807"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-operating-system-l-4",
     "courseId": "mod-operating-system-c-2",
     "order": 2,
-    "title": "操作系统学习与题库训练 核心控制器与数据校验机制",
+    "title": "死锁四大必要条件与工程防死锁规范",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 操作系统学习与题库训练 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `操作系统学习与题库训练` 的开发实践中，`操作系统学习与题库训练 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 操作系统学习与题库训练 生产实践示例\nconsole.log(\"Initializing 操作系统学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "理解死锁产生的四个充要条件，掌握全局锁顺序、带超时尝试加锁与缩短临界区三大工程防线。",
+    "contentMarkdown": "# 死锁四大必要条件与工程防死锁规范\n\n## 1. 死锁的四个必要条件（缺一不可）\n1. **互斥条件**：资源同一时间只能被一个线程持有。\n2. **占有并等待**：线程已持有锁 A，又去阻塞等待锁 B。\n3. **不可剥夺**：已获得的锁不能被外部强行抢走，只能主动释放。\n4. **循环等待**：线程 1 等线程 2 的锁，线程 2 等线程 1 的锁，形成环。\n\n## 2. 工程中最实用的破除手段\n- **打破循环等待（最推荐）**：制定**全局加锁顺序**。例如银行转账需要同时锁两个账户，规定必须按 `min(from_id, to_id)` 到 `max(from_id, to_id)` 的顺序加锁，从数学上杜绝成环。\n- **带超时的 `tryLock`**：无法在限定时间内拿到第二把锁时，主动释放已持有的第一把锁并随机退避重试。\n- **禁止持锁调用外部 RPC 或回调**：不仅极易引发死锁，还会把所有等待线程拖死。\n\n> [!IMPORTANT]\n> 遇到线上服务卡死但 CPU 占用接近 0% 时，优先抓取所有线程栈快照，检查是否存在多个线程互相卡在 `mutex_lock` 等待链上。",
+    "knowledgePoints": [
+      "os-kp-0049",
+      "os-kp-0054",
+      "os-kp-0055"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-operating-system-l-5",
     "courseId": "mod-operating-system-c-3",
     "order": 1,
-    "title": "操作系统学习与题库训练 缓存优化与垃圾回收调优",
+    "title": "虚拟内存、多级页表与 TLB 快表加速",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 操作系统学习与题库训练 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `操作系统学习与题库训练` 的开发实践中，`操作系统学习与题库训练 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 操作系统学习与题库训练 生产实践示例\nconsole.log(\"Initializing 操作系统学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "理解为何 64 位系统必须采用四级页表省内存，以及硬件 MMU 与 TLB 缓存如何把地址翻译压缩到单时钟周期。",
+    "contentMarkdown": "# 虚拟内存、多级页表与 TLB 快表加速\n\n## 1. 虚拟内存带来的三大红利\n- **进程隔离与安全**：每个进程都以为自己独占连续的地址空间，无法越界读写其他进程内存。\n- **按需分配物理页**：`malloc` 申请大块内存时只分配虚拟地址，真正首次写入触发缺页中断才映射物理页框。\n- **简化链接与加载**：程序编译时可固定虚拟入口地址，无需担心物理内存碎片。\n\n## 2. 多级页表 + TLB 快表协作\n如果用单级页表映射 4GB 空间（每页 4KB），每个进程都需要连续 4MB 页表，哪怕只用了几 KB 内存；**多级页表**按需创建下级页表，极大节省内存。为避免每次访存都要查 4 次内存页表，CPU 内部集成了高速缓存 **TLB（Translation Lookaside Buffer）**：命中 TLB 时翻译仅需 ~1 ns；大内存服务（如数据库、JVM）还可开启 **HugePages（2MB 大页）** 显著提高 TLB 覆盖范围与命中率。",
+    "knowledgePoints": [
+      "os-kp-0075",
+      "os-kp-0072",
+      "os-kp-0070",
+      "os-kp-0724"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-operating-system-l-6",
     "courseId": "mod-operating-system-c-3",
     "order": 2,
-    "title": "操作系统学习与题库训练 可观测性日志与分布式链路监控",
+    "title": "缺页中断、写时复制（COW）与 OOM Killer",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 操作系统学习与题库训练 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `操作系统学习与题库训练` 的开发实践中，`操作系统学习与题库训练 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 操作系统学习与题库训练 生产实践示例\nconsole.log(\"Initializing 操作系统学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "深入理解 `fork()` 秒级创建大内存进程背后的写时复制原理，以及容器环境下触发 OOMKilled 的排查要点。",
+    "contentMarkdown": "# 缺页中断、写时复制（COW）与 OOM Killer\n\n## 1. 写时复制（Copy-on-Write）的威力\nRedis 执行 `BGSAVE` 生成 RDB 快照时，主进程可能占了 20GB 内存，为什么 `fork()` 子进程能在几十毫秒内完成？\n因为 `fork()` 并不会立刻拷贝 20GB 物理内存，而是让父子进程共享同一批只读物理页；只有当父进程收到写请求修改某个页时，触发缺页异常，内核才把**被修改的那一个 4KB 页**复制一份给父进程写入。\n\n> [!WARNING]\n> 如果在 Redis `BGSAVE` 期间业务发生大面积写请求，COW 会导致实际物理内存翻倍，进而触发 **OOM Killer** 直接杀掉主进程！因此线上通常只给 Redis 分配不超过机器总内存 60%–70% 的 `maxmemory`。\n\n## 2. 常见页面置换与 OOM 排查\n- **缺页中断分类**：数据已在 Page Cache 中称为**次缺页（Minor Page Fault）**，无需磁盘 IO；需从磁盘/Swap 读入称为**主缺页（Major Page Fault）**，延迟高达毫秒级。\n- **容器 OOMKilled（Exit Code 137）**：当进程 RSS + 不可回收页缓存超过 cgroup `memory.limit` 时，内核按 `oom_score` 优先终止占用最高的进程。",
+    "knowledgePoints": [
+      "os-kp-0727",
+      "os-kp-0077",
+      "os-kp-0734"
+    ],
+    "estimatedMinutes": 40
+  },
+  {
+    "id": "mod-operating-system-l-7",
+    "courseId": "mod-operating-system-c-4",
+    "order": 1,
+    "title": "VFS、Inode、Page Cache 与 fsync 落盘语义",
+    "slug": "lesson-4-1",
+    "summary": "分清文件名（dentry）与文件实体（Inode），理解为什么 `write()` 成功不等于数据已安全落盘。",
+    "contentMarkdown": "# VFS、Inode、Page Cache 与 fsync 落盘语义\n\n## 1. 一切皆文件：VFS 与 Inode\nLinux 通过虚拟文件系统（VFS）屏蔽 ext4、XFS、NFS 差异。磁盘上真正存储文件元数据（权限、大小、数据块指针）的是 **Inode**，而目录项（`dentry`）只是“文件名 → Inode 号”的映射：\n- **硬链接**：多个文件名指向同一个 Inode，删除其中一个只是引用计数 `-1`；\n- **软链接**：独立 Inode，内容保存目标路径字符串，可跨文件系统。\n\n## 2. Page Cache 与 `fsync` 持久化真相\n应用程序调用 `write()` 写文件时，数据只是拷贝到内核内存中的 **Page Cache（脏页）** 便立刻返回，由内核后台线程异步刷盘。若机器突然断电，未刷盘的脏页会全部丢失！\n因此 MySQL Redo Log、Redis AOF 与 Kafka 等存储引擎在保证数据不丢时，必须显式调用 **`fsync(fd)`** 强制把脏页与元数据刷入磁盘持久化介质。",
+    "knowledgePoints": [
+      "os-kp-0088",
+      "os-kp-0728",
+      "os-kp-0720"
+    ],
+    "estimatedMinutes": 35,
+    "practiceQuestionIds": [
+      "mod-operating-system-q-25"
+    ]
+  },
+  {
+    "id": "mod-operating-system-l-8",
+    "courseId": "mod-operating-system-c-4",
+    "order": 2,
+    "title": "IO 多路复用（epoll）与零拷贝（sendfile）",
+    "slug": "lesson-4-2",
+    "summary": "彻底讲清 epoll 如何解决 C10K 问题（红黑树 + 就绪链表 + ET/LT），以及 Kafka/Nginx 零拷贝吞吐秘诀。",
+    "contentMarkdown": "# IO 多路复用（epoll）与零拷贝（sendfile）\n\n## 1. `select` / `poll` vs `epoll`\n\n| 机制 | 最大 FD 限制 | 每次调用复杂度 | 内核数据结构 |\n| :--- | :--- | :--- | :--- |\n| `select` | 默认 1024 | $O(N)$ 全量拷贝并轮询 | 位图数组 |\n| `poll` | 无硬限制 | $O(N)$ 全量拷贝并轮询 | 动态链表/数组 |\n| **`epoll`** | 仅受系统 FD 上限约束 | **$O(1)$ 仅返回活跃就绪 FD** | **红黑树（管理注册 FD）+ 双向就绪链表（事件回调）** |\n\n- **LT（水平触发，默认）**：缓冲区只要还有数据未读完，下次 `epoll_wait` 仍会通知，编程简单不易漏读。\n- **ET（边缘触发）**：仅在状态变化瞬间通知一次，**必须配合非阻塞 Socket 循环读到 `EAGAIN`**，减少重复触发次数（Nginx 默认采用 ET）。\n\n## 2. `sendfile` 零拷贝原理\n传统发送静态文件需要经历：`磁盘 → 内核 Page Cache → 用户态缓冲 → 内核 Socket 缓冲 → 网卡`（4 次拷贝 + 4 次态切换）。使用 Linux **`sendfile` + 网卡 SG-DMA** 后，数据直接从 Page Cache 经 DMA 送往网卡，**CPU 零拷贝且仅需 2 次态切换**，这也是 Nginx 与 Kafka 轻松跑满万兆网卡的核心原因。",
+    "knowledgePoints": [
+      "os-kp-0098",
+      "os-kp-0731",
+      "os-kp-0722"
+    ],
+    "estimatedMinutes": 45,
+    "practiceQuestionIds": [
+      "mod-operating-system-q-26"
+    ]
   }
 ]
